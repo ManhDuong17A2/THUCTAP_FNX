@@ -1,0 +1,569 @@
+﻿wp_id,project_id,wp_name,planned_start,planned_end,wp_value_vnd,status
+WP0001,P001,Tổng quan tài liệu và xác định bài toán,2023-07-08,2023-10-03,516013000,Hoàn thành
+WP0002,P001,Thiết kế thí nghiệm,2023-08-10,2023-12-13,177653000,Hoàn thành
+WP0003,P001,Chuẩn bị mẫu và hóa chất,2023-09-12,2024-01-01,420201000,Hoàn thành
+WP0004,P001,Thử nghiệm quy mô phòng thí nghiệm,2023-10-15,2024-02-19,316229000,Hoàn thành
+WP0005,P001,Phân tích kết quả thử nghiệm,2023-11-17,2024-01-16,233059000,Hoàn thành
+WP0006,P001,Tối ưu hóa quy trình,2023-12-20,2024-03-07,55510000,Hoàn thành
+WP0007,P001,Thử nghiệm quy mô pilot,2024-01-22,2024-05-16,442619000,Hoàn thành
+WP0008,P001,Đánh giá hiệu quả kinh tế – kỹ thuật,2024-02-25,2024-06-24,208211000,Hoàn thành
+WP0009,P001,Xây dựng quy trình công nghệ,2024-03-29,2024-06-23,449222000,Hoàn thành
+WP0010,P001,Hồ sơ chuyển giao công nghệ,2024-05-01,2024-08-01,141281000,Hoàn thành
+WP0011,P002,Tiếp nhận và phân tích yêu cầu,2023-11-16,2024-01-21,625254000,Hủy
+WP0012,P002,Khảo sát nhà cung cấp,2023-12-07,2024-02-05,755446000,Hủy
+WP0013,P002,Báo giá và đàm phán,2023-12-28,2024-03-03,890455000,Hủy
+WP0014,P002,Ký hợp đồng và tạm ứng,2024-01-18,2024-03-23,1157809000,Hủy
+WP0015,P002,Đặt hàng và theo dõi sản xuất,2024-02-08,2024-03-26,284828000,Hủy
+WP0016,P002,Kiểm tra chất lượng đầu vào,2024-02-29,2024-05-12,296732000,Hủy
+WP0017,P002,Vận chuyển và thông quan,2024-03-21,2024-06-04,510745000,Hủy
+WP0018,P002,Nhập kho và kiểm đếm,2024-04-12,2024-05-21,949709000,Hủy
+WP0019,P002,Giao hàng theo lô,2024-05-03,2024-06-27,723022000,Hủy
+WP0020,P003,Tiếp nhận và phân tích yêu cầu,2025-06-12,2025-07-23,1763973000,Hoàn thành
+WP0021,P003,Khảo sát nhà cung cấp,2025-07-12,2025-09-23,1197301000,Hoàn thành
+WP0022,P003,Báo giá và đàm phán,2025-08-11,2025-09-20,523643000,Hoàn thành
+WP0023,P003,Ký hợp đồng và tạm ứng,2025-09-11,2025-10-30,743129000,Hoàn thành
+WP0024,P003,Đặt hàng và theo dõi sản xuất,2025-10-11,2025-12-20,768046000,Hoàn thành
+WP0025,P003,Kiểm tra chất lượng đầu vào,2025-11-10,2025-12-22,954711000,Hoàn thành
+WP0026,P003,Vận chuyển và thông quan,2025-12-11,2026-02-17,1138197000,Hoàn thành
+WP0027,P004,Tiếp nhận và phân tích yêu cầu,2022-11-12,2022-12-13,935488000,Hoàn thành
+WP0028,P004,Khảo sát nhà cung cấp,2022-11-23,2022-12-25,586685000,Hoàn thành
+WP0029,P004,Báo giá và đàm phán,2022-12-05,2022-12-21,3031690000,Hoàn thành
+WP0030,P004,Ký hợp đồng và tạm ứng,2022-12-16,2023-01-10,792555000,Hoàn thành
+WP0031,P004,Đặt hàng và theo dõi sản xuất,2022-12-28,2023-01-12,1698744000,Hoàn thành
+WP0032,P004,Kiểm tra chất lượng đầu vào,2023-01-09,2023-01-30,2528791000,Hoàn thành
+WP0033,P004,Vận chuyển và thông quan,2023-01-20,2023-02-16,2876048000,Hoàn thành
+WP0034,P005,Tiếp nhận và phân tích yêu cầu,2026-09-16,2026-10-28,2177425000,Hoàn thành
+WP0035,P005,Khảo sát nhà cung cấp,2026-10-04,2027-01-01,1745275000,Đang thực hiện
+WP0036,P005,Báo giá và đàm phán,2026-10-22,2026-12-16,1885375000,Đang thực hiện
+WP0037,P005,Ký hợp đồng và tạm ứng,2026-11-09,2027-02-03,839766000,Đang thực hiện
+WP0038,P005,Đặt hàng và theo dõi sản xuất,2026-11-27,2027-01-21,799724000,Đang thực hiện
+WP0039,P005,Kiểm tra chất lượng đầu vào,2026-12-16,2027-03-07,1013187000,Chưa bắt đầu
+WP0040,P005,Vận chuyển và thông quan,2027-01-03,2027-03-31,1563466000,Chưa bắt đầu
+WP0041,P005,Nhập kho và kiểm đếm,2027-01-21,2027-03-31,1620365000,Chưa bắt đầu
+WP0042,P005,Giao hàng theo lô,2027-02-08,2027-04-04,771601000,Chưa bắt đầu
+WP0043,P005,Đối soát và nghiệm thu giao nhận,2027-02-26,2027-04-12,829592000,Chưa bắt đầu
+WP0044,P005,Thanh toán và quyết toán,2027-03-17,2027-05-24,1968671000,Chưa bắt đầu
+WP0045,P005,Hỗ trợ kỹ thuật sau bán,2027-04-04,2027-05-31,1152553000,Chưa bắt đầu
+WP0046,P006,Khảo sát và phân tích yêu cầu,2024-03-21,2024-05-24,127714000,Hoàn thành
+WP0047,P006,Thiết kế giải pháp,2024-04-09,2024-06-17,19640000,Hoàn thành
+WP0048,P006,Thiết kế cơ sở dữ liệu,2024-04-29,2024-07-11,169152000,Hoàn thành
+WP0049,P006,Cấu hình và phát triển chức năng,2024-05-19,2024-08-15,157702000,Hoàn thành
+WP0050,P006,Tích hợp với hệ thống hiện có,2024-06-08,2024-07-22,205159000,Hoàn thành
+WP0051,P006,Chuyển đổi và nạp dữ liệu,2024-06-27,2024-09-17,168945000,Hoàn thành
+WP0052,P006,Kiểm thử chức năng,2024-07-17,2024-09-22,353589000,Hoàn thành
+WP0053,P006,Kiểm thử chấp nhận người dùng,2024-08-06,2024-10-31,130258000,Hoàn thành
+WP0054,P006,Đào tạo người dùng,2024-08-26,2024-10-05,155556000,Hoàn thành
+WP0055,P006,Triển khai vận hành chính thức,2024-09-15,2024-11-30,355122000,Hoàn thành
+WP0056,P006,Hỗ trợ sau triển khai,2024-10-04,2024-12-02,188163000,Hoàn thành
+WP0057,P007,Tiếp nhận và phân tích yêu cầu,2023-09-03,2023-10-27,511551000,Hoàn thành
+WP0058,P007,Khảo sát nhà cung cấp,2023-09-23,2023-11-16,687105000,Hoàn thành
+WP0059,P007,Báo giá và đàm phán,2023-10-14,2023-12-24,480667000,Hoàn thành
+WP0060,P007,Ký hợp đồng và tạm ứng,2023-11-04,2023-12-18,910601000,Hoàn thành
+WP0061,P007,Đặt hàng và theo dõi sản xuất,2023-11-24,2024-01-21,827429000,Hoàn thành
+WP0062,P007,Kiểm tra chất lượng đầu vào,2023-12-15,2024-01-21,251924000,Hoàn thành
+WP0063,P007,Vận chuyển và thông quan,2024-01-05,2024-03-01,466946000,Hoàn thành
+WP0064,P007,Nhập kho và kiểm đếm,2024-01-25,2024-03-09,546948000,Hoàn thành
+WP0065,P007,Giao hàng theo lô,2024-02-15,2024-04-09,301829000,Hoàn thành
+WP0066,P008,Khảo sát và phân tích yêu cầu,2022-02-05,2022-04-01,157743000,Hoàn thành
+WP0067,P008,Thiết kế giải pháp,2022-02-19,2022-04-13,120522000,Hoàn thành
+WP0068,P008,Thiết kế cơ sở dữ liệu,2022-03-06,2022-04-20,237124000,Hoàn thành
+WP0069,P008,Cấu hình và phát triển chức năng,2022-03-21,2022-04-25,236403000,Hoàn thành
+WP0070,P008,Tích hợp với hệ thống hiện có,2022-04-04,2022-05-23,282741000,Hoàn thành
+WP0071,P008,Chuyển đổi và nạp dữ liệu,2022-04-19,2022-06-17,321266000,Hoàn thành
+WP0072,P008,Kiểm thử chức năng,2022-05-04,2022-06-01,73370000,Hoàn thành
+WP0073,P008,Kiểm thử chấp nhận người dùng,2022-05-18,2022-07-05,474217000,Hoàn thành
+WP0074,P008,Đào tạo người dùng,2022-06-02,2022-07-19,366620000,Hoàn thành
+WP0075,P008,Triển khai vận hành chính thức,2022-06-17,2022-07-28,234995000,Hoàn thành
+WP0076,P009,Tổng quan tài liệu và xác định bài toán,2023-08-22,2023-11-07,70422000,Hoàn thành
+WP0077,P009,Thiết kế thí nghiệm,2023-09-19,2024-01-11,429994000,Hoàn thành
+WP0078,P009,Chuẩn bị mẫu và hóa chất,2023-10-17,2024-01-26,440209000,Hoàn thành
+WP0079,P009,Thử nghiệm quy mô phòng thí nghiệm,2023-11-14,2024-03-25,168702000,Hoàn thành
+WP0080,P009,Phân tích kết quả thử nghiệm,2023-12-12,2024-04-22,513987000,Hoàn thành
+WP0081,P009,Tối ưu hóa quy trình,2024-01-09,2024-04-23,66953000,Hoàn thành
+WP0082,P009,Thử nghiệm quy mô pilot,2024-02-07,2024-06-19,135962000,Hoàn thành
+WP0083,P009,Đánh giá hiệu quả kinh tế – kỹ thuật,2024-03-06,2024-07-05,306448000,Hoàn thành
+WP0084,P009,Xây dựng quy trình công nghệ,2024-04-03,2024-07-23,132407000,Hoàn thành
+WP0085,P009,Hồ sơ chuyển giao công nghệ,2024-05-01,2024-09-13,198606000,Hoàn thành
+WP0086,P009,Đào tạo tiếp nhận công nghệ,2024-05-29,2024-09-15,190626000,Hoàn thành
+WP0087,P009,Nghiệm thu đề tài,2024-06-27,2024-09-23,210684000,Hoàn thành
+WP0088,P010,Khảo sát và thiết kế cơ sở,2025-02-11,2025-07-06,4094885000,Hoàn thành
+WP0089,P010,Thiết kế kỹ thuật chi tiết,2025-04-04,2025-06-30,1586464000,Hoàn thành
+WP0090,P010,Mua sắm thiết bị chính,2025-05-26,2025-08-06,5912579000,Hoàn thành
+WP0091,P010,Mua sắm hóa chất và vật tư,2025-07-17,2025-10-09,1380589000,Hoàn thành
+WP0092,P010,Chuẩn bị mặt bằng và hạ tầng,2025-09-07,2025-11-29,2505633000,Hoàn thành
+WP0093,P010,Gia công và chế tạo kết cấu,2025-10-29,2026-02-15,1802503000,Hoàn thành
+WP0094,P010,Lắp đặt thiết bị,2025-12-20,2026-04-16,720347000,Hoàn thành
+WP0095,P011,Khảo sát và phân tích yêu cầu,2025-08-08,2025-09-07,122821000,Hoàn thành
+WP0096,P011,Thiết kế giải pháp,2025-08-18,2025-09-17,373420000,Hoàn thành
+WP0097,P011,Thiết kế cơ sở dữ liệu,2025-08-28,2025-09-19,152485000,Hoàn thành
+WP0098,P011,Cấu hình và phát triển chức năng,2025-09-07,2025-09-29,87323000,Hoàn thành
+WP0099,P011,Tích hợp với hệ thống hiện có,2025-09-17,2025-10-19,130802000,Hoàn thành
+WP0100,P011,Chuyển đổi và nạp dữ liệu,2025-09-27,2025-10-31,87726000,Hoàn thành
+WP0101,P011,Kiểm thử chức năng,2025-10-07,2025-10-24,142788000,Hoàn thành
+WP0102,P011,Kiểm thử chấp nhận người dùng,2025-10-17,2025-11-06,75728000,Hoàn thành
+WP0103,P011,Đào tạo người dùng,2025-10-27,2025-11-23,299907000,Hoàn thành
+WP0104,P012,Khảo sát và phân tích yêu cầu,2022-06-22,2022-08-24,433245000,Hoàn thành
+WP0105,P012,Thiết kế giải pháp,2022-07-14,2022-08-17,188186000,Hoàn thành
+WP0106,P012,Thiết kế cơ sở dữ liệu,2022-08-06,2022-09-24,174114000,Hoàn thành
+WP0107,P012,Cấu hình và phát triển chức năng,2022-08-28,2022-10-16,61285000,Hoàn thành
+WP0108,P012,Tích hợp với hệ thống hiện có,2022-09-20,2022-10-29,87913000,Hoàn thành
+WP0109,P012,Chuyển đổi và nạp dữ liệu,2022-10-12,2022-12-13,149123000,Hoàn thành
+WP0110,P012,Kiểm thử chức năng,2022-11-04,2022-12-25,208134000,Hoàn thành
+WP0111,P013,Khảo sát và phân tích yêu cầu,2025-09-26,2025-11-06,211357000,Hoàn thành
+WP0112,P013,Thiết kế giải pháp,2025-10-17,2025-12-22,413503000,Hoàn thành
+WP0113,P013,Thiết kế cơ sở dữ liệu,2025-11-07,2025-12-11,475142000,Hoàn thành
+WP0114,P013,Cấu hình và phát triển chức năng,2025-11-28,2026-01-14,299368000,Hoàn thành
+WP0115,P013,Tích hợp với hệ thống hiện có,2025-12-20,2026-01-28,346377000,Hoàn thành
+WP0116,P013,Chuyển đổi và nạp dữ liệu,2026-01-10,2026-03-14,132731000,Hoàn thành
+WP0117,P013,Kiểm thử chức năng,2026-01-31,2026-03-27,289502000,Hoàn thành
+WP0118,P013,Kiểm thử chấp nhận người dùng,2026-02-21,2026-04-14,141021000,Hoàn thành
+WP0119,P014,Khảo sát và phân tích yêu cầu,2026-09-23,2026-10-31,241333000,Hoàn thành
+WP0120,P014,Thiết kế giải pháp,2026-10-04,2026-11-16,351649000,Hoàn thành
+WP0121,P014,Thiết kế cơ sở dữ liệu,2026-10-16,2026-11-29,185181000,Đang thực hiện
+WP0122,P014,Cấu hình và phát triển chức năng,2026-10-27,2026-12-11,163638000,Đang thực hiện
+WP0123,P014,Tích hợp với hệ thống hiện có,2026-11-08,2026-12-05,269330000,Hoàn thành
+WP0124,P014,Chuyển đổi và nạp dữ liệu,2026-11-20,2026-12-28,622798000,Đang thực hiện
+WP0125,P014,Kiểm thử chức năng,2026-12-01,2027-01-26,461963000,Đang thực hiện
+WP0126,P014,Kiểm thử chấp nhận người dùng,2026-12-13,2027-01-12,865867000,Đang thực hiện
+WP0127,P014,Đào tạo người dùng,2026-12-24,2027-02-08,265361000,Chưa bắt đầu
+WP0128,P014,Triển khai vận hành chính thức,2027-01-05,2027-03-03,299442000,Chưa bắt đầu
+WP0129,P014,Hỗ trợ sau triển khai,2027-01-17,2027-02-24,662817000,Chưa bắt đầu
+WP0130,P014,Nghiệm thu và bàn giao,2027-01-28,2027-03-06,684620000,Chưa bắt đầu
+WP0131,P015,Tiếp nhận và phân tích yêu cầu,2026-03-25,2026-04-25,1072930000,Hoàn thành
+WP0132,P015,Khảo sát nhà cung cấp,2026-04-02,2026-04-16,1146439000,Hoàn thành
+WP0133,P015,Báo giá và đàm phán,2026-04-10,2026-05-12,1049880000,Hoàn thành
+WP0134,P015,Ký hợp đồng và tạm ứng,2026-04-18,2026-05-09,859972000,Hoàn thành
+WP0135,P015,Đặt hàng và theo dõi sản xuất,2026-04-26,2026-05-23,1369643000,Hoàn thành
+WP0136,P015,Kiểm tra chất lượng đầu vào,2026-05-04,2026-05-23,1247852000,Hoàn thành
+WP0137,P015,Vận chuyển và thông quan,2026-05-12,2026-05-29,598655000,Hoàn thành
+WP0138,P015,Nhập kho và kiểm đếm,2026-05-21,2026-06-06,627299000,Hoàn thành
+WP0139,P015,Giao hàng theo lô,2026-05-29,2026-06-25,330680000,Hoàn thành
+WP0140,P015,Đối soát và nghiệm thu giao nhận,2026-06-06,2026-06-29,607650000,Hoàn thành
+WP0141,P016,Tổng quan tài liệu và xác định bài toán,2022-07-25,2022-10-11,382746000,Hoàn thành
+WP0142,P016,Thiết kế thí nghiệm,2022-09-03,2022-11-06,442474000,Hoàn thành
+WP0143,P016,Chuẩn bị mẫu và hóa chất,2022-10-13,2023-02-10,421278000,Hoàn thành
+WP0144,P016,Thử nghiệm quy mô phòng thí nghiệm,2022-11-22,2023-04-10,481146000,Hoàn thành
+WP0145,P016,Phân tích kết quả thử nghiệm,2023-01-01,2023-05-14,221766000,Hoàn thành
+WP0146,P016,Tối ưu hóa quy trình,2023-02-10,2023-06-26,227400000,Hoàn thành
+WP0147,P016,Thử nghiệm quy mô pilot,2023-03-22,2023-07-03,507414000,Hoàn thành
+WP0148,P016,Đánh giá hiệu quả kinh tế – kỹ thuật,2023-05-01,2023-08-12,730365000,Hoàn thành
+WP0149,P016,Xây dựng quy trình công nghệ,2023-06-10,2023-09-22,578411000,Hoàn thành
+WP0150,P017,Khảo sát và thiết kế cơ sở,2024-09-17,2024-11-29,692298000,Hoàn thành
+WP0151,P017,Thiết kế kỹ thuật chi tiết,2024-10-14,2024-12-23,603461000,Hoàn thành
+WP0152,P017,Mua sắm thiết bị chính,2024-11-11,2025-02-08,1944954000,Hoàn thành
+WP0153,P017,Mua sắm hóa chất và vật tư,2024-12-08,2025-02-22,855902000,Hoàn thành
+WP0154,P017,Chuẩn bị mặt bằng và hạ tầng,2025-01-05,2025-03-06,1646315000,Hoàn thành
+WP0155,P017,Gia công và chế tạo kết cấu,2025-02-02,2025-03-18,567624000,Hoàn thành
+WP0156,P017,Lắp đặt thiết bị,2025-03-01,2025-05-23,1261941000,Hoàn thành
+WP0157,P017,Lắp đặt hệ thống điện – điều khiển,2025-03-29,2025-06-04,507506000,Hoàn thành
+WP0158,P018,Khảo sát và thiết kế cơ sở,2024-12-23,2025-02-27,722394000,Hoàn thành
+WP0159,P018,Thiết kế kỹ thuật chi tiết,2025-01-09,2025-02-16,1465098000,Hoàn thành
+WP0160,P018,Mua sắm thiết bị chính,2025-01-26,2025-03-07,628756000,Hoàn thành
+WP0161,P018,Mua sắm hóa chất và vật tư,2025-02-12,2025-04-23,1138542000,Hoàn thành
+WP0162,P018,Chuẩn bị mặt bằng và hạ tầng,2025-03-02,2025-04-15,1050549000,Hoàn thành
+WP0163,P018,Gia công và chế tạo kết cấu,2025-03-19,2025-05-29,1062821000,Hoàn thành
+WP0164,P018,Lắp đặt thiết bị,2025-04-05,2025-06-15,966657000,Hoàn thành
+WP0165,P018,Lắp đặt hệ thống điện – điều khiển,2025-04-22,2025-06-01,814385000,Hoàn thành
+WP0166,P018,Chạy thử không tải,2025-05-10,2025-07-17,1486872000,Hoàn thành
+WP0167,P018,Chạy thử có tải và hiệu chỉnh,2025-05-27,2025-08-11,1015216000,Hoàn thành
+WP0168,P018,Nghiệm thu và bàn giao,2025-06-13,2025-08-07,133016000,Hoàn thành
+WP0169,P018,Đào tạo vận hành,2025-07-01,2025-08-24,384694000,Hoàn thành
+WP0170,P019,Khảo sát và thiết kế cơ sở,2025-06-19,2025-12-02,1139648000,Hoàn thành
+WP0171,P019,Thiết kế kỹ thuật chi tiết,2025-08-08,2025-12-17,2189388000,Hoàn thành
+WP0172,P019,Mua sắm thiết bị chính,2025-09-27,2026-02-20,6644375000,Hoàn thành
+WP0173,P019,Mua sắm hóa chất và vật tư,2025-11-16,2026-03-09,1008045000,Hoàn thành
+WP0174,P019,Chuẩn bị mặt bằng và hạ tầng,2026-01-05,2026-06-23,1081418000,Hoàn thành
+WP0175,P019,Gia công và chế tạo kết cấu,2026-02-24,2026-06-09,306883000,Hoàn thành
+WP0176,P019,Lắp đặt thiết bị,2026-04-15,2026-08-28,1711224000,Đang thực hiện
+WP0177,P019,Lắp đặt hệ thống điện – điều khiển,2026-06-04,2026-11-27,3390592000,Đang thực hiện
+WP0178,P019,Chạy thử không tải,2026-07-24,2026-12-01,1919427000,Đang thực hiện
+WP0179,P020,Tổng quan tài liệu và xác định bài toán,2023-08-15,2023-11-07,541464000,Hoàn thành
+WP0180,P020,Thiết kế thí nghiệm,2023-09-17,2023-12-07,542570000,Hoàn thành
+WP0181,P020,Chuẩn bị mẫu và hóa chất,2023-10-20,2023-12-21,516252000,Hoàn thành
+WP0182,P020,Thử nghiệm quy mô phòng thí nghiệm,2023-11-23,2024-02-18,1686298000,Hoàn thành
+WP0183,P020,Phân tích kết quả thử nghiệm,2023-12-26,2024-02-23,318871000,Hoàn thành
+WP0184,P020,Tối ưu hóa quy trình,2024-01-29,2024-04-24,529181000,Hoàn thành
+WP0185,P020,Thử nghiệm quy mô pilot,2024-03-02,2024-06-18,396545000,Hoàn thành
+WP0186,P020,Đánh giá hiệu quả kinh tế – kỹ thuật,2024-04-05,2024-06-25,368820000,Hoàn thành
+WP0187,P021,Tiếp nhận và phân tích yêu cầu,2026-06-09,2026-07-30,2004653000,Hoàn thành
+WP0188,P021,Khảo sát nhà cung cấp,2026-07-02,2026-08-18,630903000,Hoàn thành
+WP0189,P021,Báo giá và đàm phán,2026-07-26,2026-09-19,1235684000,Hoàn thành
+WP0190,P021,Ký hợp đồng và tạm ứng,2026-08-19,2026-10-24,1576944000,Hoàn thành
+WP0191,P021,Đặt hàng và theo dõi sản xuất,2026-09-11,2026-10-22,640866000,Hoàn thành
+WP0192,P021,Kiểm tra chất lượng đầu vào,2026-10-05,2026-12-08,2271813000,Tạm dừng
+WP0193,P021,Vận chuyển và thông quan,2026-10-29,2026-12-05,837014000,Tạm dừng
+WP0194,P021,Nhập kho và kiểm đếm,2026-11-21,2027-01-18,798123000,Chưa bắt đầu
+WP0195,P022,Khảo sát và phân tích yêu cầu,2022-12-29,2023-02-13,599488000,Hoàn thành
+WP0196,P022,Thiết kế giải pháp,2023-01-27,2023-04-12,706654000,Hoàn thành
+WP0197,P022,Thiết kế cơ sở dữ liệu,2023-02-26,2023-04-21,840098000,Hoàn thành
+WP0198,P022,Cấu hình và phát triển chức năng,2023-03-27,2023-05-23,835421000,Hoàn thành
+WP0199,P022,Tích hợp với hệ thống hiện có,2023-04-26,2023-07-23,503630000,Hoàn thành
+WP0200,P022,Chuyển đổi và nạp dữ liệu,2023-05-26,2023-07-28,406593000,Hoàn thành
+WP0201,P022,Kiểm thử chức năng,2023-06-24,2023-08-23,458018000,Hoàn thành
+WP0202,P022,Kiểm thử chấp nhận người dùng,2023-07-24,2023-10-04,944098000,Hoàn thành
+WP0203,P023,Khảo sát và thiết kế cơ sở,2023-02-28,2023-05-15,1726528000,Hoàn thành
+WP0204,P023,Thiết kế kỹ thuật chi tiết,2023-04-05,2023-06-09,3654227000,Hoàn thành
+WP0205,P023,Mua sắm thiết bị chính,2023-05-12,2023-09-08,5737332000,Hoàn thành
+WP0206,P023,Mua sắm hóa chất và vật tư,2023-06-18,2023-09-20,18340988000,Hoàn thành
+WP0207,P023,Chuẩn bị mặt bằng và hạ tầng,2023-07-24,2023-11-05,2018754000,Hoàn thành
+WP0208,P023,Gia công và chế tạo kết cấu,2023-08-30,2023-12-03,5188239000,Hoàn thành
+WP0209,P023,Lắp đặt thiết bị,2023-10-06,2023-12-13,9718603000,Hoàn thành
+WP0210,P023,Lắp đặt hệ thống điện – điều khiển,2023-11-12,2024-02-16,2231732000,Hoàn thành
+WP0211,P023,Chạy thử không tải,2023-12-18,2024-03-23,1496598000,Hoàn thành
+WP0212,P024,Khảo sát và thiết kế cơ sở,2026-07-22,2026-10-27,487634000,Đang thực hiện
+WP0213,P024,Thiết kế kỹ thuật chi tiết,2026-09-05,2027-01-21,624820000,Đang thực hiện
+WP0214,P024,Mua sắm thiết bị chính,2026-10-20,2027-03-10,752717000,Đang thực hiện
+WP0215,P024,Mua sắm hóa chất và vật tư,2026-12-04,2027-03-29,1206331000,Chưa bắt đầu
+WP0216,P024,Chuẩn bị mặt bằng và hạ tầng,2027-01-18,2027-05-21,465890000,Chưa bắt đầu
+WP0217,P024,Gia công và chế tạo kết cấu,2027-03-05,2027-06-23,1571393000,Chưa bắt đầu
+WP0218,P024,Lắp đặt thiết bị,2027-04-19,2027-09-26,932408000,Chưa bắt đầu
+WP0219,P024,Lắp đặt hệ thống điện – điều khiển,2027-06-03,2027-09-06,796744000,Chưa bắt đầu
+WP0220,P024,Chạy thử không tải,2027-07-18,2027-11-13,466064000,Chưa bắt đầu
+WP0221,P025,Khảo sát và phân tích yêu cầu,2023-11-15,2023-12-01,86040000,Hoàn thành
+WP0222,P025,Thiết kế giải pháp,2023-11-23,2023-12-22,242932000,Hoàn thành
+WP0223,P025,Thiết kế cơ sở dữ liệu,2023-12-02,2023-12-19,208264000,Hoàn thành
+WP0224,P025,Cấu hình và phát triển chức năng,2023-12-11,2024-01-01,80681000,Hoàn thành
+WP0225,P025,Tích hợp với hệ thống hiện có,2023-12-20,2024-01-07,348297000,Hoàn thành
+WP0226,P025,Chuyển đổi và nạp dữ liệu,2023-12-29,2024-01-25,96015000,Hoàn thành
+WP0227,P025,Kiểm thử chức năng,2024-01-07,2024-01-24,434966000,Hoàn thành
+WP0228,P025,Kiểm thử chấp nhận người dùng,2024-01-16,2024-02-08,291002000,Hoàn thành
+WP0229,P025,Đào tạo người dùng,2024-01-25,2024-02-10,383104000,Hoàn thành
+WP0230,P025,Triển khai vận hành chính thức,2024-02-03,2024-02-28,135699000,Hoàn thành
+WP0231,P026,Khảo sát và thiết kế cơ sở,2023-05-26,2023-09-06,1919214000,Hoàn thành
+WP0232,P026,Thiết kế kỹ thuật chi tiết,2023-07-06,2023-11-27,699184000,Hoàn thành
+WP0233,P026,Mua sắm thiết bị chính,2023-08-16,2024-01-29,1268077000,Hoàn thành
+WP0234,P026,Mua sắm hóa chất và vật tư,2023-09-26,2024-02-18,1779225000,Hoàn thành
+WP0235,P026,Chuẩn bị mặt bằng và hạ tầng,2023-11-06,2024-03-25,444641000,Hoàn thành
+WP0236,P026,Gia công và chế tạo kết cấu,2023-12-18,2024-03-08,268679000,Hoàn thành
+WP0237,P026,Lắp đặt thiết bị,2024-01-28,2024-04-30,555723000,Hoàn thành
+WP0238,P026,Lắp đặt hệ thống điện – điều khiển,2024-03-09,2024-07-12,1115840000,Hoàn thành
+WP0239,P026,Chạy thử không tải,2024-04-19,2024-08-25,2572932000,Hoàn thành
+WP0240,P026,Chạy thử có tải và hiệu chỉnh,2024-05-31,2024-09-22,1793486000,Hoàn thành
+WP0241,P027,Khảo sát và thiết kế cơ sở,2025-01-28,2025-04-25,3779309000,Hoàn thành
+WP0242,P027,Thiết kế kỹ thuật chi tiết,2025-03-07,2025-07-25,2036342000,Hoàn thành
+WP0243,P027,Mua sắm thiết bị chính,2025-04-14,2025-08-14,4145937000,Hoàn thành
+WP0244,P027,Mua sắm hóa chất và vật tư,2025-05-22,2025-08-07,1658221000,Hoàn thành
+WP0245,P027,Chuẩn bị mặt bằng và hạ tầng,2025-06-29,2025-10-11,2383371000,Hoàn thành
+WP0246,P027,Gia công và chế tạo kết cấu,2025-08-06,2025-12-08,1678191000,Hoàn thành
+WP0247,P027,Lắp đặt thiết bị,2025-09-13,2025-12-12,688821000,Hoàn thành
+WP0248,P027,Lắp đặt hệ thống điện – điều khiển,2025-10-21,2026-03-05,7816668000,Hoàn thành
+WP0249,P027,Chạy thử không tải,2025-11-28,2026-03-28,3969330000,Hoàn thành
+WP0250,P027,Chạy thử có tải và hiệu chỉnh,2026-01-05,2026-06-04,4794173000,Hoàn thành
+WP0251,P027,Nghiệm thu và bàn giao,2026-02-12,2026-06-04,3427637000,Hoàn thành
+WP0252,P028,Tiếp nhận và phân tích yêu cầu,2023-03-28,2023-04-20,1239988000,Hoàn thành
+WP0253,P028,Khảo sát nhà cung cấp,2023-04-13,2023-05-18,543149000,Hoàn thành
+WP0254,P028,Báo giá và đàm phán,2023-04-30,2023-06-08,498239000,Hoàn thành
+WP0255,P028,Ký hợp đồng và tạm ứng,2023-05-17,2023-06-11,1134292000,Hoàn thành
+WP0256,P028,Đặt hàng và theo dõi sản xuất,2023-06-03,2023-06-30,2253116000,Hoàn thành
+WP0257,P028,Kiểm tra chất lượng đầu vào,2023-06-20,2023-07-14,335427000,Hoàn thành
+WP0258,P028,Vận chuyển và thông quan,2023-07-07,2023-08-14,1024788000,Hoàn thành
+WP0259,P029,Khảo sát và thiết kế cơ sở,2023-02-18,2023-08-06,4027709000,Hoàn thành
+WP0260,P029,Thiết kế kỹ thuật chi tiết,2023-03-25,2023-07-03,6097168000,Hoàn thành
+WP0261,P029,Mua sắm thiết bị chính,2023-04-29,2023-07-16,4703920000,Hoàn thành
+WP0262,P029,Mua sắm hóa chất và vật tư,2023-06-03,2023-11-02,6558795000,Hoàn thành
+WP0263,P029,Chuẩn bị mặt bằng và hạ tầng,2023-07-08,2023-11-04,12514466000,Hủy
+WP0264,P029,Gia công và chế tạo kết cấu,2023-08-13,2023-11-20,1561191000,Hoàn thành
+WP0265,P029,Lắp đặt thiết bị,2023-09-17,2024-02-26,2613355000,Hủy
+WP0266,P029,Lắp đặt hệ thống điện – điều khiển,2023-10-22,2024-02-02,3539728000,Hủy
+WP0267,P029,Chạy thử không tải,2023-11-26,2024-04-14,11728252000,Hủy
+WP0268,P029,Chạy thử có tải và hiệu chỉnh,2023-12-31,2024-05-21,4312260000,Hủy
+WP0269,P029,Nghiệm thu và bàn giao,2024-02-05,2024-06-06,3158057000,Hủy
+WP0270,P029,Đào tạo vận hành,2024-03-11,2024-06-29,4161098000,Hủy
+WP0271,P030,Khảo sát và phân tích yêu cầu,2022-04-20,2022-06-09,166138000,Hoàn thành
+WP0272,P030,Thiết kế giải pháp,2022-05-02,2022-06-08,92565000,Hoàn thành
+WP0273,P030,Thiết kế cơ sở dữ liệu,2022-05-15,2022-07-01,271091000,Hoàn thành
+WP0274,P030,Cấu hình và phát triển chức năng,2022-05-28,2022-07-09,347294000,Hoàn thành
+WP0275,P030,Tích hợp với hệ thống hiện có,2022-06-10,2022-07-12,117025000,Hoàn thành
+WP0276,P030,Chuyển đổi và nạp dữ liệu,2022-06-23,2022-08-09,278097000,Hoàn thành
+WP0277,P030,Kiểm thử chức năng,2022-07-06,2022-08-05,227774000,Hoàn thành
+WP0278,P030,Kiểm thử chấp nhận người dùng,2022-07-18,2022-08-27,82489000,Hoàn thành
+WP0279,P030,Đào tạo người dùng,2022-07-31,2022-09-14,205721000,Hoàn thành
+WP0280,P030,Triển khai vận hành chính thức,2022-08-13,2022-09-18,199806000,Hoàn thành
+WP0281,P031,Tổng quan tài liệu và xác định bài toán,2022-05-14,2022-07-12,315145000,Hoàn thành
+WP0282,P031,Thiết kế thí nghiệm,2022-06-05,2022-07-11,221444000,Hoàn thành
+WP0283,P031,Chuẩn bị mẫu và hóa chất,2022-06-28,2022-09-01,751907000,Hoàn thành
+WP0284,P031,Thử nghiệm quy mô phòng thí nghiệm,2022-07-21,2022-09-28,250640000,Hoàn thành
+WP0285,P031,Phân tích kết quả thử nghiệm,2022-08-13,2022-09-22,84029000,Hoàn thành
+WP0286,P031,Tối ưu hóa quy trình,2022-09-05,2022-11-11,56670000,Hoàn thành
+WP0287,P031,Thử nghiệm quy mô pilot,2022-09-28,2022-11-05,521281000,Hoàn thành
+WP0288,P031,Đánh giá hiệu quả kinh tế – kỹ thuật,2022-10-20,2022-12-15,559883000,Hoàn thành
+WP0289,P032,Khảo sát và thiết kế cơ sở,2026-01-12,2026-03-30,443027000,Hoàn thành
+WP0290,P032,Thiết kế kỹ thuật chi tiết,2026-02-09,2026-06-17,730164000,Tạm dừng
+WP0291,P032,Mua sắm thiết bị chính,2026-03-09,2026-05-21,2321684000,Tạm dừng
+WP0292,P032,Mua sắm hóa chất và vật tư,2026-04-07,2026-07-13,3117111000,Tạm dừng
+WP0293,P032,Chuẩn bị mặt bằng và hạ tầng,2026-05-05,2026-08-07,2414149000,Chưa bắt đầu
+WP0294,P032,Gia công và chế tạo kết cấu,2026-06-03,2026-08-24,1761769000,Chưa bắt đầu
+WP0295,P032,Lắp đặt thiết bị,2026-07-01,2026-09-16,2046387000,Chưa bắt đầu
+WP0296,P032,Lắp đặt hệ thống điện – điều khiển,2026-07-29,2026-12-07,4043796000,Chưa bắt đầu
+WP0297,P032,Chạy thử không tải,2026-08-27,2026-12-16,3044522000,Chưa bắt đầu
+WP0298,P032,Chạy thử có tải và hiệu chỉnh,2026-09-24,2027-01-21,3608575000,Chưa bắt đầu
+WP0299,P032,Nghiệm thu và bàn giao,2026-10-23,2027-01-20,495826000,Chưa bắt đầu
+WP0300,P032,Đào tạo vận hành,2026-11-20,2027-02-17,2799991000,Chưa bắt đầu
+WP0301,P033,Khảo sát và thiết kế cơ sở,2026-04-06,2026-07-05,1691802000,Hoàn thành
+WP0302,P033,Thiết kế kỹ thuật chi tiết,2026-05-06,2026-07-13,2270508000,Hoàn thành
+WP0303,P033,Mua sắm thiết bị chính,2026-06-05,2026-10-10,1322755000,Hoàn thành
+WP0304,P033,Mua sắm hóa chất và vật tư,2026-07-06,2026-09-25,631229000,Hoàn thành
+WP0305,P033,Chuẩn bị mặt bằng và hạ tầng,2026-08-05,2026-11-05,1377178000,Đang thực hiện
+WP0306,P033,Gia công và chế tạo kết cấu,2026-09-05,2026-11-18,1662170000,Đang thực hiện
+WP0307,P033,Lắp đặt thiết bị,2026-10-05,2027-02-18,1278571000,Đang thực hiện
+WP0308,P033,Lắp đặt hệ thống điện – điều khiển,2026-11-05,2027-01-11,1465854000,Đang thực hiện
+WP0309,P033,Chạy thử không tải,2026-12-05,2027-03-19,613122000,Chưa bắt đầu
+WP0310,P033,Chạy thử có tải và hiệu chỉnh,2027-01-05,2027-03-16,657154000,Chưa bắt đầu
+WP0311,P033,Nghiệm thu và bàn giao,2027-02-04,2027-06-10,1474125000,Chưa bắt đầu
+WP0312,P033,Đào tạo vận hành,2027-03-07,2027-06-10,2243533000,Chưa bắt đầu
+WP0313,P034,Tiếp nhận và phân tích yêu cầu,2022-03-20,2022-05-07,2037878000,Hoàn thành
+WP0314,P034,Khảo sát nhà cung cấp,2022-04-08,2022-06-04,1316301000,Hoàn thành
+WP0315,P034,Báo giá và đàm phán,2022-04-27,2022-06-26,2501130000,Hoàn thành
+WP0316,P034,Ký hợp đồng và tạm ứng,2022-05-16,2022-07-17,2018791000,Hoàn thành
+WP0317,P034,Đặt hàng và theo dõi sản xuất,2022-06-04,2022-08-03,2512727000,Hoàn thành
+WP0318,P034,Kiểm tra chất lượng đầu vào,2022-06-23,2022-07-23,330025000,Hoàn thành
+WP0319,P034,Vận chuyển và thông quan,2022-07-12,2022-08-31,381746000,Hoàn thành
+WP0320,P034,Nhập kho và kiểm đếm,2022-07-31,2022-09-15,1208401000,Hoàn thành
+WP0321,P035,Tiếp nhận và phân tích yêu cầu,2023-09-19,2023-11-01,866112000,Hoàn thành
+WP0322,P035,Khảo sát nhà cung cấp,2023-10-01,2023-11-06,2652548000,Hoàn thành
+WP0323,P035,Báo giá và đàm phán,2023-10-14,2023-11-15,2269199000,Hoàn thành
+WP0324,P035,Ký hợp đồng và tạm ứng,2023-10-26,2023-12-03,2093261000,Hoàn thành
+WP0325,P035,Đặt hàng và theo dõi sản xuất,2023-11-08,2023-12-07,2534731000,Hoàn thành
+WP0326,P035,Kiểm tra chất lượng đầu vào,2023-11-21,2023-12-28,779650000,Hoàn thành
+WP0327,P035,Vận chuyển và thông quan,2023-12-03,2023-12-27,878234000,Hoàn thành
+WP0328,P035,Nhập kho và kiểm đếm,2023-12-16,2024-01-24,432861000,Hoàn thành
+WP0329,P035,Giao hàng theo lô,2023-12-29,2024-01-31,1233405000,Hoàn thành
+WP0330,P036,Khảo sát và thiết kế cơ sở,2022-10-17,2022-11-24,1400326000,Hoàn thành
+WP0331,P036,Thiết kế kỹ thuật chi tiết,2022-11-09,2023-01-15,3559213000,Hoàn thành
+WP0332,P036,Mua sắm thiết bị chính,2022-12-03,2023-02-18,4275777000,Hoàn thành
+WP0333,P036,Mua sắm hóa chất và vật tư,2022-12-26,2023-02-04,3306234000,Hoàn thành
+WP0334,P036,Chuẩn bị mặt bằng và hạ tầng,2023-01-19,2023-03-25,3357873000,Hoàn thành
+WP0335,P036,Gia công và chế tạo kết cấu,2023-02-11,2023-04-25,2322126000,Hoàn thành
+WP0336,P036,Lắp đặt thiết bị,2023-03-07,2023-04-28,421504000,Hoàn thành
+WP0337,P036,Lắp đặt hệ thống điện – điều khiển,2023-03-30,2023-05-11,1102289000,Hoàn thành
+WP0338,P036,Chạy thử không tải,2023-04-23,2023-06-23,3494659000,Hoàn thành
+WP0339,P037,Tiếp nhận và phân tích yêu cầu,2023-04-08,2023-06-02,695642000,Hoàn thành
+WP0340,P037,Khảo sát nhà cung cấp,2023-04-25,2023-06-08,1146786000,Hoàn thành
+WP0341,P037,Báo giá và đàm phán,2023-05-12,2023-06-30,1455993000,Hoàn thành
+WP0342,P037,Ký hợp đồng và tạm ứng,2023-05-29,2023-07-14,785244000,Hoàn thành
+WP0343,P037,Đặt hàng và theo dõi sản xuất,2023-06-15,2023-08-01,363596000,Hoàn thành
+WP0344,P037,Kiểm tra chất lượng đầu vào,2023-07-02,2023-08-20,200941000,Hoàn thành
+WP0345,P037,Vận chuyển và thông quan,2023-07-19,2023-08-28,557687000,Hoàn thành
+WP0346,P037,Nhập kho và kiểm đếm,2023-08-05,2023-09-15,762111000,Hoàn thành
+WP0347,P038,Tổng quan tài liệu và xác định bài toán,2022-06-01,2022-10-02,162159000,Hoàn thành
+WP0348,P038,Thiết kế thí nghiệm,2022-07-02,2022-11-21,47813000,Hoàn thành
+WP0349,P038,Chuẩn bị mẫu và hóa chất,2022-08-02,2023-01-01,788496000,Hoàn thành
+WP0350,P038,Thử nghiệm quy mô phòng thí nghiệm,2022-09-02,2022-12-21,756756000,Hoàn thành
+WP0351,P038,Phân tích kết quả thử nghiệm,2022-10-03,2023-02-15,103822000,Hoàn thành
+WP0352,P038,Tối ưu hóa quy trình,2022-11-03,2023-03-02,193906000,Hoàn thành
+WP0353,P038,Thử nghiệm quy mô pilot,2022-12-05,2023-03-27,334264000,Hoàn thành
+WP0354,P038,Đánh giá hiệu quả kinh tế – kỹ thuật,2023-01-05,2023-05-23,624333000,Hoàn thành
+WP0355,P038,Xây dựng quy trình công nghệ,2023-02-05,2023-05-22,1134581000,Hoàn thành
+WP0356,P038,Hồ sơ chuyển giao công nghệ,2023-03-08,2023-07-08,232409000,Hoàn thành
+WP0357,P038,Đào tạo tiếp nhận công nghệ,2023-04-08,2023-06-20,239458000,Hoàn thành
+WP0358,P038,Nghiệm thu đề tài,2023-05-09,2023-08-15,423002000,Hoàn thành
+WP0359,P039,Khảo sát và thiết kế cơ sở,2026-03-02,2026-05-04,1632747000,Hoàn thành
+WP0360,P039,Thiết kế kỹ thuật chi tiết,2026-03-30,2026-05-27,1818139000,Hoàn thành
+WP0361,P039,Mua sắm thiết bị chính,2026-04-28,2026-07-15,1205141000,Hoàn thành
+WP0362,P039,Mua sắm hóa chất và vật tư,2026-05-26,2026-07-26,494731000,Hoàn thành
+WP0363,P039,Chuẩn bị mặt bằng và hạ tầng,2026-06-24,2026-10-09,965969000,Tạm dừng
+WP0364,P039,Gia công và chế tạo kết cấu,2026-07-23,2026-11-10,1010891000,Tạm dừng
+WP0365,P039,Lắp đặt thiết bị,2026-08-20,2026-10-31,1514576000,Tạm dừng
+WP0366,P039,Lắp đặt hệ thống điện – điều khiển,2026-09-18,2027-01-11,2092041000,Chưa bắt đầu
+WP0367,P039,Chạy thử không tải,2026-10-17,2027-01-01,1674855000,Chưa bắt đầu
+WP0368,P039,Chạy thử có tải và hiệu chỉnh,2026-11-14,2027-02-02,3317910000,Chưa bắt đầu
+WP0369,P040,Tiếp nhận và phân tích yêu cầu,2022-12-25,2023-01-13,2067719000,Hoàn thành
+WP0370,P040,Khảo sát nhà cung cấp,2023-01-06,2023-02-01,2469970000,Hoàn thành
+WP0371,P040,Báo giá và đàm phán,2023-01-18,2023-02-20,2955951000,Hoàn thành
+WP0372,P040,Ký hợp đồng và tạm ứng,2023-01-30,2023-02-27,596303000,Hoàn thành
+WP0373,P040,Đặt hàng và theo dõi sản xuất,2023-02-12,2023-02-28,1187449000,Hoàn thành
+WP0374,P040,Kiểm tra chất lượng đầu vào,2023-02-24,2023-03-24,2856980000,Hoàn thành
+WP0375,P040,Vận chuyển và thông quan,2023-03-08,2023-04-05,1067628000,Hoàn thành
+WP0376,P041,Khảo sát và thiết kế cơ sở,2022-06-09,2022-09-08,1001203000,Hoàn thành
+WP0377,P041,Thiết kế kỹ thuật chi tiết,2022-07-08,2022-09-14,952771000,Hoàn thành
+WP0378,P041,Mua sắm thiết bị chính,2022-08-06,2022-10-20,2176070000,Hoàn thành
+WP0379,P041,Mua sắm hóa chất và vật tư,2022-09-05,2022-12-14,1692563000,Hoàn thành
+WP0380,P041,Chuẩn bị mặt bằng và hạ tầng,2022-10-04,2022-12-24,2771027000,Hoàn thành
+WP0381,P041,Gia công và chế tạo kết cấu,2022-11-03,2022-12-31,1716137000,Hoàn thành
+WP0382,P041,Lắp đặt thiết bị,2022-12-02,2023-01-23,2035152000,Hoàn thành
+WP0383,P041,Lắp đặt hệ thống điện – điều khiển,2023-01-01,2023-04-15,463505000,Hoàn thành
+WP0384,P041,Chạy thử không tải,2023-01-30,2023-04-08,3448787000,Hoàn thành
+WP0385,P041,Chạy thử có tải và hiệu chỉnh,2023-03-01,2023-05-22,777784000,Hoàn thành
+WP0386,P042,Tiếp nhận và phân tích yêu cầu,2025-06-26,2025-07-24,592663000,Hoàn thành
+WP0387,P042,Khảo sát nhà cung cấp,2025-07-05,2025-07-25,1873174000,Hoàn thành
+WP0388,P042,Báo giá và đàm phán,2025-07-14,2025-08-02,1720094000,Hoàn thành
+WP0389,P042,Ký hợp đồng và tạm ứng,2025-07-23,2025-08-13,1576522000,Hoàn thành
+WP0390,P042,Đặt hàng và theo dõi sản xuất,2025-08-01,2025-08-28,800603000,Hoàn thành
+WP0391,P042,Kiểm tra chất lượng đầu vào,2025-08-10,2025-09-08,2621143000,Hoàn thành
+WP0392,P042,Vận chuyển và thông quan,2025-08-19,2025-09-08,1964166000,Hoàn thành
+WP0393,P042,Nhập kho và kiểm đếm,2025-08-28,2025-09-16,888771000,Hoàn thành
+WP0394,P042,Giao hàng theo lô,2025-09-06,2025-10-06,2854371000,Hoàn thành
+WP0395,P042,Đối soát và nghiệm thu giao nhận,2025-09-15,2025-10-10,2833494000,Hoàn thành
+WP0396,P043,Tiếp nhận và phân tích yêu cầu,2024-07-23,2024-10-08,518331000,Hoàn thành
+WP0397,P043,Khảo sát nhà cung cấp,2024-08-11,2024-10-16,443982000,Hoàn thành
+WP0398,P043,Báo giá và đàm phán,2024-08-30,2024-11-12,805825000,Hoàn thành
+WP0399,P043,Ký hợp đồng và tạm ứng,2024-09-18,2024-11-30,1285843000,Hoàn thành
+WP0400,P043,Đặt hàng và theo dõi sản xuất,2024-10-08,2024-12-04,813566000,Hoàn thành
+WP0401,P043,Kiểm tra chất lượng đầu vào,2024-10-27,2024-12-11,2256612000,Hoàn thành
+WP0402,P043,Vận chuyển và thông quan,2024-11-15,2025-01-16,489637000,Hoàn thành
+WP0403,P043,Nhập kho và kiểm đếm,2024-12-05,2025-02-19,1187399000,Hoàn thành
+WP0404,P043,Giao hàng theo lô,2024-12-24,2025-01-31,1846762000,Hoàn thành
+WP0405,P043,Đối soát và nghiệm thu giao nhận,2025-01-12,2025-03-07,872044000,Hoàn thành
+WP0406,P044,Tiếp nhận và phân tích yêu cầu,2026-09-20,2026-10-21,629614000,Hoàn thành
+WP0407,P044,Khảo sát nhà cung cấp,2026-10-05,2026-12-05,828488000,Đang thực hiện
+WP0408,P044,Báo giá và đàm phán,2026-10-20,2026-12-04,367171000,Đang thực hiện
+WP0409,P044,Ký hợp đồng và tạm ứng,2026-11-05,2026-12-22,261819000,Đang thực hiện
+WP0410,P044,Đặt hàng và theo dõi sản xuất,2026-11-20,2026-12-20,699865000,Đang thực hiện
+WP0411,P044,Kiểm tra chất lượng đầu vào,2026-12-06,2027-01-27,331681000,Đang thực hiện
+WP0412,P044,Vận chuyển và thông quan,2026-12-21,2027-01-24,357787000,Chưa bắt đầu
+WP0413,P044,Nhập kho và kiểm đếm,2027-01-06,2027-03-05,165836000,Chưa bắt đầu
+WP0414,P044,Giao hàng theo lô,2027-01-21,2027-02-25,352438000,Chưa bắt đầu
+WP0415,P044,Đối soát và nghiệm thu giao nhận,2027-02-06,2027-03-21,130302000,Chưa bắt đầu
+WP0416,P045,Khảo sát và thiết kế cơ sở,2023-08-18,2024-01-21,1311761000,Hoàn thành
+WP0417,P045,Thiết kế kỹ thuật chi tiết,2023-10-01,2024-03-04,1591081000,Hoàn thành
+WP0418,P045,Mua sắm thiết bị chính,2023-11-14,2024-04-12,2645948000,Hủy
+WP0419,P045,Mua sắm hóa chất và vật tư,2023-12-29,2024-05-31,5791713000,Hủy
+WP0420,P045,Chuẩn bị mặt bằng và hạ tầng,2024-02-11,2024-06-06,1816862000,Hủy
+WP0421,P045,Gia công và chế tạo kết cấu,2024-03-27,2024-07-28,329177000,Hủy
+WP0422,P045,Lắp đặt thiết bị,2024-05-10,2024-10-26,2476112000,Hủy
+WP0423,P045,Lắp đặt hệ thống điện – điều khiển,2024-06-24,2024-11-14,1721208000,Hủy
+WP0424,P045,Chạy thử không tải,2024-08-07,2024-11-08,6829474000,Hủy
+WP0425,P045,Chạy thử có tải và hiệu chỉnh,2024-09-21,2025-01-22,3069663000,Hủy
+WP0426,P046,Tiếp nhận và phân tích yêu cầu,2025-04-11,2025-05-11,614915000,Hoàn thành
+WP0427,P046,Khảo sát nhà cung cấp,2025-04-22,2025-06-06,558032000,Hoàn thành
+WP0428,P046,Báo giá và đàm phán,2025-05-04,2025-06-04,557134000,Hoàn thành
+WP0429,P046,Ký hợp đồng và tạm ứng,2025-05-16,2025-06-25,674292000,Hoàn thành
+WP0430,P046,Đặt hàng và theo dõi sản xuất,2025-05-28,2025-06-18,584487000,Hoàn thành
+WP0431,P046,Kiểm tra chất lượng đầu vào,2025-06-09,2025-07-17,1449173000,Hoàn thành
+WP0432,P046,Vận chuyển và thông quan,2025-06-20,2025-08-07,613810000,Hoàn thành
+WP0433,P046,Nhập kho và kiểm đếm,2025-07-02,2025-08-01,451566000,Hoàn thành
+WP0434,P046,Giao hàng theo lô,2025-07-14,2025-08-15,915883000,Hoàn thành
+WP0435,P046,Đối soát và nghiệm thu giao nhận,2025-07-26,2025-08-28,441710000,Hoàn thành
+WP0436,P047,Tiếp nhận và phân tích yêu cầu,2023-07-11,2023-09-17,880164000,Hoàn thành
+WP0437,P047,Khảo sát nhà cung cấp,2023-08-08,2023-10-01,1984827000,Hoàn thành
+WP0438,P047,Báo giá và đàm phán,2023-09-06,2023-11-07,687074000,Hoàn thành
+WP0439,P047,Ký hợp đồng và tạm ứng,2023-10-04,2023-12-19,1739702000,Hoàn thành
+WP0440,P047,Đặt hàng và theo dõi sản xuất,2023-11-02,2024-01-10,1669724000,Hoàn thành
+WP0441,P047,Kiểm tra chất lượng đầu vào,2023-11-30,2024-01-09,1482095000,Hoàn thành
+WP0442,P047,Vận chuyển và thông quan,2023-12-29,2024-03-02,512413000,Hoàn thành
+WP0443,P048,Tiếp nhận và phân tích yêu cầu,2026-03-20,2026-04-22,1224179000,Hoàn thành
+WP0444,P048,Khảo sát nhà cung cấp,2026-04-07,2026-06-04,1097312000,Hoàn thành
+WP0445,P048,Báo giá và đàm phán,2026-04-26,2026-06-17,2353533000,Hoàn thành
+WP0446,P048,Ký hợp đồng và tạm ứng,2026-05-15,2026-07-26,566616000,Hoàn thành
+WP0447,P048,Đặt hàng và theo dõi sản xuất,2026-06-03,2026-08-02,412881000,Hoàn thành
+WP0448,P048,Kiểm tra chất lượng đầu vào,2026-06-21,2026-08-12,1136401000,Hoàn thành
+WP0449,P048,Vận chuyển và thông quan,2026-07-10,2026-09-08,568009000,Hoàn thành
+WP0450,P048,Nhập kho và kiểm đếm,2026-07-29,2026-10-10,4905831000,Hoàn thành
+WP0451,P048,Giao hàng theo lô,2026-08-17,2026-10-26,216437000,Hoàn thành
+WP0452,P048,Đối soát và nghiệm thu giao nhận,2026-09-05,2026-10-27,2516802000,Hoàn thành
+WP0453,P049,Tổng quan tài liệu và xác định bài toán,2023-09-25,2023-12-22,635212000,Hoàn thành
+WP0454,P049,Thiết kế thí nghiệm,2023-10-29,2023-12-13,668521000,Hoàn thành
+WP0455,P049,Chuẩn bị mẫu và hóa chất,2023-12-02,2024-02-11,1007457000,Hoàn thành
+WP0456,P049,Thử nghiệm quy mô phòng thí nghiệm,2024-01-06,2024-03-16,129260000,Hoàn thành
+WP0457,P049,Phân tích kết quả thử nghiệm,2024-02-09,2024-05-12,231590000,Hoàn thành
+WP0458,P049,Tối ưu hóa quy trình,2024-03-14,2024-06-04,255517000,Hoàn thành
+WP0459,P049,Thử nghiệm quy mô pilot,2024-04-18,2024-07-04,496443000,Hoàn thành
+WP0460,P050,Khảo sát và thiết kế cơ sở,2024-04-06,2024-06-05,1871758000,Hoàn thành
+WP0461,P050,Thiết kế kỹ thuật chi tiết,2024-04-27,2024-07-18,3483431000,Hoàn thành
+WP0462,P050,Mua sắm thiết bị chính,2024-05-18,2024-06-30,3024304000,Hoàn thành
+WP0463,P050,Mua sắm hóa chất và vật tư,2024-06-09,2024-07-22,1153039000,Hoàn thành
+WP0464,P050,Chuẩn bị mặt bằng và hạ tầng,2024-06-30,2024-08-23,4619372000,Hoàn thành
+WP0465,P050,Gia công và chế tạo kết cấu,2024-07-21,2024-10-12,1634917000,Hoàn thành
+WP0466,P050,Lắp đặt thiết bị,2024-08-12,2024-11-07,2190945000,Hoàn thành
+WP0467,P050,Lắp đặt hệ thống điện – điều khiển,2024-09-02,2024-10-22,1478751000,Hoàn thành
+WP0468,P050,Chạy thử không tải,2024-09-23,2024-11-18,673854000,Hoàn thành
+WP0469,P050,Chạy thử có tải và hiệu chỉnh,2024-10-15,2024-12-13,2217631000,Hoàn thành
+WP0470,P051,Tiếp nhận và phân tích yêu cầu,2023-10-02,2023-10-28,2650726000,Hoàn thành
+WP0471,P051,Khảo sát nhà cung cấp,2023-10-13,2023-11-30,1351744000,Hoàn thành
+WP0472,P051,Báo giá và đàm phán,2023-10-25,2023-12-08,966766000,Hoàn thành
+WP0473,P051,Ký hợp đồng và tạm ứng,2023-11-06,2023-12-08,1106013000,Hoàn thành
+WP0474,P051,Đặt hàng và theo dõi sản xuất,2023-11-17,2023-12-16,2514285000,Hoàn thành
+WP0475,P051,Kiểm tra chất lượng đầu vào,2023-11-29,2023-12-30,2467277000,Hoàn thành
+WP0476,P051,Vận chuyển và thông quan,2023-12-11,2024-01-15,978210000,Hoàn thành
+WP0477,P051,Nhập kho và kiểm đếm,2023-12-23,2024-02-12,2389153000,Hoàn thành
+WP0478,P051,Giao hàng theo lô,2024-01-03,2024-01-25,1947555000,Hoàn thành
+WP0479,P051,Đối soát và nghiệm thu giao nhận,2024-01-15,2024-02-08,3678460000,Hoàn thành
+WP0480,P051,Thanh toán và quyết toán,2024-01-27,2024-03-02,930812000,Hoàn thành
+WP0481,P052,Tiếp nhận và phân tích yêu cầu,2025-02-09,2025-03-30,461521000,Hoàn thành
+WP0482,P052,Khảo sát nhà cung cấp,2025-02-26,2025-03-31,448595000,Hoàn thành
+WP0483,P052,Báo giá và đàm phán,2025-03-16,2025-05-06,610068000,Hoàn thành
+WP0484,P052,Ký hợp đồng và tạm ứng,2025-04-02,2025-05-19,186292000,Hoàn thành
+WP0485,P052,Đặt hàng và theo dõi sản xuất,2025-04-20,2025-06-01,799567000,Hoàn thành
+WP0486,P052,Kiểm tra chất lượng đầu vào,2025-05-07,2025-07-08,147280000,Hoàn thành
+WP0487,P052,Vận chuyển và thông quan,2025-05-25,2025-07-01,591695000,Hoàn thành
+WP0488,P052,Nhập kho và kiểm đếm,2025-06-11,2025-08-01,392632000,Hoàn thành
+WP0489,P052,Giao hàng theo lô,2025-06-29,2025-08-14,877351000,Hoàn thành
+WP0490,P053,Khảo sát và phân tích yêu cầu,2026-01-17,2026-03-11,192034000,Hoàn thành
+WP0491,P053,Thiết kế giải pháp,2026-02-12,2026-04-11,101603000,Hoàn thành
+WP0492,P053,Thiết kế cơ sở dữ liệu,2026-03-10,2026-05-06,184249000,Hoàn thành
+WP0493,P053,Cấu hình và phát triển chức năng,2026-04-06,2026-05-22,248347000,Hoàn thành
+WP0494,P053,Tích hợp với hệ thống hiện có,2026-05-02,2026-07-19,21241000,Hoàn thành
+WP0495,P053,Chuyển đổi và nạp dữ liệu,2026-05-29,2026-07-14,133587000,Hoàn thành
+WP0496,P053,Kiểm thử chức năng,2026-06-24,2026-08-30,51464000,Hoàn thành
+WP0497,P053,Kiểm thử chấp nhận người dùng,2026-07-21,2026-09-23,45475000,Hoàn thành
+WP0498,P054,Khảo sát và phân tích yêu cầu,2023-06-01,2023-07-07,279514000,Hoàn thành
+WP0499,P054,Thiết kế giải pháp,2023-06-13,2023-07-15,205914000,Hoàn thành
+WP0500,P054,Thiết kế cơ sở dữ liệu,2023-06-25,2023-07-21,204851000,Hoàn thành
+WP0501,P054,Cấu hình và phát triển chức năng,2023-07-07,2023-08-01,276191000,Hoàn thành
+WP0502,P054,Tích hợp với hệ thống hiện có,2023-07-20,2023-08-24,247731000,Hoàn thành
+WP0503,P054,Chuyển đổi và nạp dữ liệu,2023-08-01,2023-09-09,217958000,Hoàn thành
+WP0504,P054,Kiểm thử chức năng,2023-08-13,2023-08-31,203352000,Hoàn thành
+WP0505,P054,Kiểm thử chấp nhận người dùng,2023-08-26,2023-09-25,38489000,Hoàn thành
+WP0506,P055,Khảo sát và thiết kế cơ sở,2023-03-17,2023-06-16,5449827000,Hoàn thành
+WP0507,P055,Thiết kế kỹ thuật chi tiết,2023-04-15,2023-06-17,1608425000,Hoàn thành
+WP0508,P055,Mua sắm thiết bị chính,2023-05-14,2023-09-02,7258971000,Hoàn thành
+WP0509,P055,Mua sắm hóa chất và vật tư,2023-06-12,2023-10-03,2708346000,Hoàn thành
+WP0510,P055,Chuẩn bị mặt bằng và hạ tầng,2023-07-11,2023-09-06,13062991000,Hoàn thành
+WP0511,P055,Gia công và chế tạo kết cấu,2023-08-09,2023-11-19,6473620000,Hoàn thành
+WP0512,P055,Lắp đặt thiết bị,2023-09-07,2023-11-22,8579130000,Hoàn thành
+WP0513,P055,Lắp đặt hệ thống điện – điều khiển,2023-10-06,2024-01-20,1287289000,Hoàn thành
+WP0514,P055,Chạy thử không tải,2023-11-04,2024-01-08,7480010000,Hoàn thành
+WP0515,P055,Chạy thử có tải và hiệu chỉnh,2023-12-03,2024-03-18,15556403000,Hoàn thành
+WP0516,P055,Nghiệm thu và bàn giao,2024-01-01,2024-03-27,4599989000,Hoàn thành
+WP0517,P056,Tiếp nhận và phân tích yêu cầu,2024-08-16,2024-09-30,1037316000,Hoàn thành
+WP0518,P056,Khảo sát nhà cung cấp,2024-09-05,2024-10-09,478313000,Hoàn thành
+WP0519,P056,Báo giá và đàm phán,2024-09-26,2024-11-20,798948000,Hoàn thành
+WP0520,P056,Ký hợp đồng và tạm ứng,2024-10-17,2024-12-13,419021000,Hoàn thành
+WP0521,P056,Đặt hàng và theo dõi sản xuất,2024-11-06,2024-12-14,245641000,Hoàn thành
+WP0522,P056,Kiểm tra chất lượng đầu vào,2024-11-27,2025-02-01,1158197000,Hoàn thành
+WP0523,P056,Vận chuyển và thông quan,2024-12-18,2025-02-07,220635000,Hoàn thành
+WP0524,P056,Nhập kho và kiểm đếm,2025-01-08,2025-02-27,368928000,Hoàn thành
+WP0525,P057,Khảo sát và phân tích yêu cầu,2026-04-29,2026-06-18,333584000,Hoàn thành
+WP0526,P057,Thiết kế giải pháp,2026-05-10,2026-06-09,180805000,Hoàn thành
+WP0527,P057,Thiết kế cơ sở dữ liệu,2026-05-22,2026-07-01,494748000,Hoàn thành
+WP0528,P057,Cấu hình và phát triển chức năng,2026-06-03,2026-07-20,268960000,Hoàn thành
+WP0529,P057,Tích hợp với hệ thống hiện có,2026-06-15,2026-07-29,248253000,Hoàn thành
+WP0530,P057,Chuyển đổi và nạp dữ liệu,2026-06-27,2026-07-23,258815000,Hoàn thành
+WP0531,P057,Kiểm thử chức năng,2026-07-08,2026-08-15,376201000,Hoàn thành
+WP0532,P057,Kiểm thử chấp nhận người dùng,2026-07-20,2026-09-05,201785000,Hoàn thành
+WP0533,P057,Đào tạo người dùng,2026-08-01,2026-08-28,330102000,Hoàn thành
+WP0534,P057,Triển khai vận hành chính thức,2026-08-13,2026-09-30,160026000,Hoàn thành
+WP0535,P057,Hỗ trợ sau triển khai,2026-08-25,2026-10-05,199381000,Hoàn thành
+WP0536,P057,Nghiệm thu và bàn giao,2026-09-06,2026-10-13,184341000,Hoàn thành
+WP0537,P058,Khảo sát và thiết kế cơ sở,2026-01-24,2026-04-24,1622434000,Hoàn thành
+WP0538,P058,Thiết kế kỹ thuật chi tiết,2026-02-18,2026-04-22,4387795000,Hoàn thành
+WP0539,P058,Mua sắm thiết bị chính,2026-03-16,2026-05-14,3771511000,Hoàn thành
+WP0540,P058,Mua sắm hóa chất và vật tư,2026-04-11,2026-05-23,2480948000,Hoàn thành
+WP0541,P058,Chuẩn bị mặt bằng và hạ tầng,2026-05-07,2026-06-29,1354397000,Hoàn thành
+WP0542,P058,Gia công và chế tạo kết cấu,2026-06-02,2026-07-14,2484254000,Hoàn thành
+WP0543,P058,Lắp đặt thiết bị,2026-06-28,2026-09-11,1889601000,Hoàn thành
+WP0544,P058,Lắp đặt hệ thống điện – điều khiển,2026-07-24,2026-10-13,5371938000,Hoàn thành
+WP0545,P058,Chạy thử không tải,2026-08-19,2026-10-25,1616121000,Hoàn thành
+WP0546,P059,Tổng quan tài liệu và xác định bài toán,2022-07-30,2022-10-29,325683000,Hoàn thành
+WP0547,P059,Thiết kế thí nghiệm,2022-08-18,2022-11-16,299113000,Hoàn thành
+WP0548,P059,Chuẩn bị mẫu và hóa chất,2022-09-07,2022-12-05,367267000,Hoàn thành
+WP0549,P059,Thử nghiệm quy mô phòng thí nghiệm,2022-09-27,2022-11-29,193492000,Hoàn thành
+WP0550,P059,Phân tích kết quả thử nghiệm,2022-10-17,2023-01-21,248668000,Hoàn thành
+WP0551,P059,Tối ưu hóa quy trình,2022-11-06,2023-02-04,181065000,Hoàn thành
+WP0552,P059,Thử nghiệm quy mô pilot,2022-11-26,2023-02-21,395358000,Hoàn thành
+WP0553,P059,Đánh giá hiệu quả kinh tế – kỹ thuật,2022-12-15,2023-03-03,256288000,Hoàn thành
+WP0554,P059,Xây dựng quy trình công nghệ,2023-01-04,2023-03-29,306130000,Hoàn thành
+WP0555,P059,Hồ sơ chuyển giao công nghệ,2023-01-24,2023-04-01,386654000,Hoàn thành
+WP0556,P059,Đào tạo tiếp nhận công nghệ,2023-02-13,2023-04-07,334616000,Hoàn thành
+WP0557,P059,Nghiệm thu đề tài,2023-03-05,2023-05-06,197666000,Hoàn thành
+WP0558,P060,Tiếp nhận và phân tích yêu cầu,2023-07-11,2023-08-05,269176000,Hoàn thành
+WP0559,P060,Khảo sát nhà cung cấp,2023-07-20,2023-08-14,267653000,Hoàn thành
+WP0560,P060,Báo giá và đàm phán,2023-07-30,2023-08-25,1455452000,Hoàn thành
+WP0561,P060,Ký hợp đồng và tạm ứng,2023-08-09,2023-09-07,799663000,Hoàn thành
+WP0562,P060,Đặt hàng và theo dõi sản xuất,2023-08-19,2023-09-08,213016000,Hoàn thành
+WP0563,P060,Kiểm tra chất lượng đầu vào,2023-08-29,2023-10-09,1601679000,Hoàn thành
+WP0564,P060,Vận chuyển và thông quan,2023-09-08,2023-10-21,858051000,Hoàn thành
+WP0565,P060,Nhập kho và kiểm đếm,2023-09-18,2023-10-12,2509882000,Hoàn thành
+WP0566,P060,Giao hàng theo lô,2023-09-28,2023-11-04,885617000,Hoàn thành
+WP0567,P060,Đối soát và nghiệm thu giao nhận,2023-10-08,2023-11-15,905145000,Hoàn thành
+WP0568,P060,Thanh toán và quyết toán,2023-10-18,2023-11-17,746666000,Hoàn thành

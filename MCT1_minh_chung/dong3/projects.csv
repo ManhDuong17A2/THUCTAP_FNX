@@ -1,0 +1,61 @@
+﻿project_id,project_name,client_id,client_name,project_type,manager_id,planned_start,planned_end,actual_start,actual_end,budget_vnd,status
+P001,Nghiên cứu quy trình xử lý bề mặt – KH-C002 (2023),C002,Công ty KH-C002,Nghiên cứu R&D và chuyển giao công nghệ,NV004,2023-07-08,2024-08-01,2023-07-18,2024-07-30,2960000000,Hoàn thành
+P002,Cung ứng vật tư công nghiệp – KH-C012 (2023),C012,Công ty KH-C012,Cung ứng hóa chất và vật tư công nghiệp,NV006,16/11/2023,27/06/2024,16/11/2023,25/01/2024,6194000000,Hủy
+P003,Cung ứng vật tư công nghiệp – KH-C002 (2025),C002,Công ty KH-C002,Cung ứng hóa chất và vật tư công nghiệp,NV001,12/06/2025,17/02/2026,23/06/2025,05/06/2026,7089000000,Hoàn thành
+P004,Cung ứng vật tư công nghiệp – KH-C013 (2022),C013,Công ty KH-C013,Cung ứng hóa chất và vật tư công nghiệp,NV003,12/11/2022,16/02/2023,11/11/2022,18/02/2023,12450000000,Hoàn thành
+P005,Cung ứng vật tư công nghiệp – KH-C006 (2026),C006,Công ty KH-C006,Cung ứng hóa chất và vật tư công nghiệp,NV008,16/09/2026,31/05/2027,22/09/2026,,16367000000,Đang thực hiện
+P006,Triển khai hệ thống quản lý kho vật tư – KH-C004 (2024),C004,Công ty KH-C004,Triển khai phần mềm quản lý,NV008,21/03/2024,02/12/2024,24/03/2024,27/11/2024,2031000000,Hoàn thành
+P007,Cung ứng vật tư công nghiệp – KH-C009 (2023),C009,Công ty KH-C009,Cung ứng hóa chất và vật tư công nghiệp,NV002,03/09/2023,09/04/2024,06/09/2023,,4985000000,Hoàn thành
+P008,Triển khai hệ thống báo cáo quản trị – KH-C022 (2022),C022,trung tâm kh-c022,Triển khai phần mềm quản lý,NV005,05/02/2022,28/07/2022,09/02/2022,06/10/2022,2505000000,Hoàn thành
+P009,Nghiên cứu vật liệu phủ chức năng – KH-C002 (2023),C002,Công ty KH-C002,Nghiên cứu R&D và chuyển giao công nghệ,NV005,22/08/2023,23/09/2024,01/09/2023,06/02/2025,2865000000,Hoàn thành
+P010,Xây dựng hệ thống sơn tĩnh điện – KH-C018 (2025),C018,Công ty KH-C018,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV004,11/02/2025,16/04/2026,09/02/2025,31/03/2026,18003000000,Hoàn thành
+P011,Xây dựng dashboard điều hành – KH-C018 (2025),C018,Công ty KH-C018,Triển khai phần mềm quản lý,NV002,08/08/2025,23/11/2025,11/08/2025,24/11/2025,1473000000,Hoàn thành
+P012,Triển khai phần mềm quản lý dự án – KH-C024 (2022),C024,Công ty KH-C024,Triển khai phần mềm quản lý,NV001,2022-06-22,2022-12-25,2022-06-21,2023-03-01,1302000000,Hoàn thành
+P013,Triển khai hệ thống quản lý kho vật tư – KH-C019 (2025),C019,Công ty KH-C019,Triển khai phần mềm quản lý,NV005,26/09/2025,14/04/2026,01/10/2025,26/09/2025,2309000000,Hoàn thành
+P014,Xây dựng dashboard điều hành – KH-C001 (2026),C001,Công ty KH-C001,Triển khai phần mềm quản lý,NV004,23/09/2026,06/03/2027,28/09/2026,,,Đang thực hiện
+P015,Cung ứng hóa chất xử lý bề mặt – KH-C021 (2026),C021,VIỆN KH-C021,Cung ứng hóa chất và vật tư công nghiệp,NV007,25/03/2026,29/06/2026,24/03/2026,02/07/2026,8911000000,Hoàn thành
+P016,Nghiên cứu vật liệu phủ chức năng – KH-C008 (2022),C008,Công ty KH-C008,Nghiên cứu R&D và chuyển giao công nghệ,NV008,25/07/2022,22/09/2023,28/07/2022,15/09/2023,3993000000,Hoàn thành
+P017,Lắp đặt hệ thống mạ nhúng nóng – KH-C014 (2024),C014,Công ty KH-C014,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV004,17/09/2024,04/06/2025,23/09/2024,22/08/2025,8080000000,Hoàn thành
+P018,Cải tạo nhà máy xử lý bề mặt – KH-C014 (2024),C014,Công ty KH-C014,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV003,23/12/2024,24/08/2025,24/12/2024,25/08/2025,10869000000,Hoàn thành
+P019,Lắp đặt hệ thống mạ nhúng nóng – KH-C002 (2025),C002,Công ty KH-C002,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,2025-06-19,2026-12-01,2025-07-06,,19391000000,Đang thực hiện
+P020,Chuyển giao công nghệ lớp phủ – KH-C003 (2023),C003,Công ty KH-C003,Nghiên cứu R&D và chuyển giao công nghệ,NV007,15/08/2023,25/06/2024,19/08/2023,13/11/2024,4900000000,Hoàn thành
+P021,Cung ứng hóa chất xây dựng – KH-C008 (2026),C008,Công ty KH-C008,Cung ứng hóa chất và vật tư công nghiệp,NV006,09/06/2026,18/01/2027,16/06/2026,,9996000000,Tạm dừng
+P022,Triển khai phần mềm quản lý dự án – KH-C005 (2022),C005,Công ty KH-C005,Triển khai phần mềm quản lý,NV008,29/12/2022,04/10/2023,05/01/2023,19/09/2023,5294000000,Hoàn thành
+P023,Xây dựng hệ thống sơn tĩnh điện – KH-C020 (2023),C020,Công ty KH-C020,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,28/02/2023,23/03/2024,23/03/2023,14/06/2024,50113000000,Hoàn thành
+P024,Xây dựng dây chuyền xử lý bề mặt – KH-C003 (2026),C003,Công ty KH-C003,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,22/07/2026,13/11/2027,21/07/2026,,7304000000,Đang thực hiện
+P025,Xây dựng dashboard điều hành – KH-C023 (2023),C023,Công ty KH-C023,Triển khai phần mềm quản lý,NV008,15/11/2023,28/02/2024,17/11/2023,02/03/2024,2307000000,Hoàn thành
+P026,Cải tạo nhà máy xử lý bề mặt – KH-C010 (2023),C010,Công ty KH-C010,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV006,26/05/2023,22/09/2024,30/05/2023,,12417000000,Hoàn thành
+P027,Lắp đặt hệ thống mạ nhúng nóng – KH-C001 (2025),C001,Công ty KH-C001,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV008,28/01/2025,04/06/2026,30/01/2025,22/05/2026,36378000000,Hoàn thành
+P028,Cung ứng hóa chất xử lý bề mặt – KH-C008 (2023),C008,Công ty KH-C008,Cung ứng hóa chất và vật tư công nghiệp,NV006,28/03/2023,14/08/2023,31/03/2023,14/08/2023,7029000000,Hoàn thành
+P029,Xây dựng dây chuyền xử lý bề mặt – KH-C006 (2023),C006,Công ty KH-C006,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV004,18/02/2023,29/06/2024,03/03/2023,27/11/2023,64976000000,Hủy
+P030,Xây dựng dashboard điều hành – KH-C010 (2022),C010,Công ty KH-C010,Triển khai phần mềm quản lý,NV003,20/04/2022,18/09/2022,27/04/2022,04/11/2022,1988000000,Hoàn thành
+P031,Nghiên cứu quy trình xử lý bề mặt – KH-C013 (2022),C013,Công ty KH-C013,Nghiên cứu R&D và chuyển giao công nghệ,NV007,14/05/2022,15/12/2022,17/05/2022,04/01/2023,2761000000,Hoàn thành
+P032,Cải tạo nhà máy xử lý bề mặt – KH-C013 (2026),C013,Công ty KH-C013,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV006,12/01/2026,17/02/2027,21/01/2026,,26827000000,Tạm dừng
+P033,Cải tạo nhà máy xử lý bề mặt – KH-C013,C013,Công ty KH-C013,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV004,2026-04-06,2027-06-10,2026-04-15,,16688000000,Đang thực hiện
+P034,Cung ứng hóa chất xử lý bề mặt – KH-C022 (2022),C022,Trung tâm KH-C022,Cung ứng hóa chất và vật tư công nghiệp,NV006,20/03/2022,15/09/2022,20/03/2022,14/09/2022,,Hoàn thành
+P035,Cung ứng vật tư công nghiệp – KH-C022 (2023),C022,Trung tâm KH-C022,Cung ứng hóa chất và vật tư công nghiệp,NV006,19/09/2023,31/01/2024,20/09/2023,05/02/2024,13740000000,Hoàn thành
+P036,Cải tạo nhà máy xử lý bề mặt – KH-C020 (2022),C020,Công ty KH-C020,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV008,17/10/2022,23/06/2023,20/10/2022,10/08/2023,23240000000,Hoàn thành
+P037,Cung ứng vật tư công nghiệp – KH-C015 (2023),C015,Công ty KH-C015,Cung ứng hóa chất và vật tư công nghiệp,NV003,08/04/2023,15/09/2023,10/04/2023,17/09/2023,5968000000,Hoàn thành
+P038,Chuyển giao công nghệ lớp phủ – KH-C014 (2022),C014,Cty KH-C014,Nghiên cứu R&D và chuyển giao công nghệ,NV006,01/06/2022,15/08/2023,07/06/2022,17/08/2023,5041000000,Hoàn thành
+P039,Xây dựng dây chuyền xử lý bề mặt – KH-C001 (2026),C001,Công ty KH-C001,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,02/03/2026,02/02/2027,03/03/2026,,15727000000,Tạm dừng
+P040,Cung ứng hóa chất xử lý bề mặt – KH-C014 (2022),C014,công ty kh-c014,Cung ứng hóa chất và vật tư công nghiệp,NV003,25/12/2022,05/04/2023,30/12/2022,09/05/2023,13202000000,Hoàn thành
+P041,Xây dựng dây chuyền xử lý bề mặt – KH-C009 (2022),C009,Công ty KH-C009,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,09/06/2022,22/05/2023,24/06/2022,11/08/2023,17035000000,Hoàn thành
+P042,Cung ứng hóa chất xây dựng – KH-C022 (2025),C022,Trung tâm KH-C022,Cung ứng hóa chất và vật tư công nghiệp,NV006,26/06/2025,10/10/2025,25/06/2025,07/11/2025,17725000000,Hoàn thành
+P043,Cung ứng hóa chất xây dựng – KH-C010 (2024),C010,Công ty KH-C010,Cung ứng hóa chất và vật tư công nghiệp,NV005,23/07/2024,07/03/2025,24/07/2024,08/03/2025,10520000000,Hoàn thành
+P044,Cung ứng hóa chất xử lý bề mặt – KH-C013 (2026),C013,Công ty KH-C013,Cung ứng hóa chất và vật tư công nghiệp,NV005,20/09/2026,21/03/2027,20/09/2026,,4125000000,Đang thực hiện
+P045,Cải tạo nhà máy xử lý bề mặt – KH-C019 (2023),C019,Công ty KH-C019,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV001,18/08/2023,22/01/2025,28/08/2023,08/06/2024,27583000000,Hủy
+P046,Cung ứng vật tư công nghiệp – KH-C017 (2025),C017,Công ty KH-C017,Cung ứng hóa chất và vật tư công nghiệp,NV001,11/04/2025,28/08/2025,11/04/2025,26/08/2025,6861000000,Hoàn thành
+P047,Cung ứng vật tư công nghiệp – KH-C014 (2023),C014,Công ty KH-C014,Cung ứng hóa chất và vật tư công nghiệp,NV004,11/07/2023,02/03/2024,19/07/2023,,8956000000,Hoàn thành
+P048,Cung ứng vật tư công nghiệp – KH-C005 (2026),C005,công ty kh-c005,Cung ứng hóa chất và vật tư công nghiệp,NV005,20/03/2026,27/10/2026,25/03/2026,01/11/2026,14998000000,Hoàn thành
+P049,Chuyển giao công nghệ lớp phủ – KH-C018 (2023),C018,Công ty KH-C018,Nghiên cứu R&D và chuyển giao công nghệ,NV007,25/09/2023,04/07/2024,28/09/2023,18/08/2024,3424000000,Hoàn thành
+P050,Cải tạo nhà máy xử lý bề mặt – KH-C009 (2024),C009,Công ty KH-C009,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV006,06/04/2024,13/12/2024,06/04/2024,30/01/2025,22348000000,Hoàn thành
+P051,Cung ứng hóa chất xử lý bề mặt – KH-C018 (2023),C018,Công ty KH-C018,Cung ứng hóa chất và vật tư công nghiệp,NV004,02/10/2023,02/03/2024,05/10/2023,24/03/2024,20981000000,Hoàn thành
+P052,Cung ứng hóa chất xử lý bề mặt – KH-C001 (2025),C001,Công ty KH-C001,Cung ứng hóa chất và vật tư công nghiệp,NV004,09/02/2025,14/08/2025,10/02/2025,17/08/2025,4515000000,Hoàn thành
+P053,Triển khai hệ thống báo cáo quản trị – KH-C025 (2026),C025,Công ty KH-C025,Triển khai phần mềm quản lý,NV005,17/01/2026,23/09/2026,21/01/2026,22/09/2026,978000000,Hoàn thành
+P054,Xây dựng dashboard điều hành – KH-C013 (2023),C013,Công ty KH-C013,Triển khai phần mềm quản lý,NV004,01/06/2023,25/09/2023,29/05/2023,27/09/2023,1674000000,Hoàn thành
+P055,Xây dựng hệ thống sơn tĩnh điện – KH-C020,C020,Công ty KH-C020,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV006,2023-03-17,2024-03-27,2023-03-21,2024-03-24,74065000000,Hoàn thành
+P056,Cung ứng hóa chất xây dựng – KH-C020 (2024),C020,Công ty KH-C020,Cung ứng hóa chất và vật tư công nghiệp,NV008,16/08/2024,27/02/2025,17/08/2024,27/02/2025,4727000000,Hoàn thành
+P057,Xây dựng dashboard điều hành – KH-C015 (2026),C015,Công ty KH-C015  ,Triển khai phần mềm quản lý,NV003,29/04/2026,13/10/2026,29/04/2026,10/10/2026,3237000000,Hoàn thành
+P058,Xây dựng hệ thống sơn tĩnh điện – KH-C008 (2026),C008,công ty kh-c008,Xây dựng nhà máy/dây chuyền xử lý bề mặt,NV006,24/01/2026,25/10/2026,27/01/2026,13/10/2026,24979000000,Hoàn thành
+P059,Nghiên cứu quy trình xử lý bề mặt – KH-C002 (2022),C002,Công ty KH-C002,Nghiên cứu R&D và chuyển giao công nghệ,NV004,30/07/2022,06/05/2023,09/08/2022,24/04/2023,3492000000,Hoàn thành
+P060,Cung ứng hóa chất xây dựng – KH-C024 (2023),C024,Công ty KH-C024,Cung ứng hóa chất và vật tư công nghiệp,NV001,11/07/2023,17/11/2023,13/07/2023,18/11/2023,10512000000,Hoàn thành

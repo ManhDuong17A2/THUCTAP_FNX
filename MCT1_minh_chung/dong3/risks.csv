@@ -1,0 +1,305 @@
+﻿risk_id,project_id,risk_category,description,severity,status,identified_date,resolved_date
+R0001,P001,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,02/04/2024,11/05/2024
+R0002,P001,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,14/09/2023,23/09/2023
+R0003,P001,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,2024-05-15,2024-06-12
+R0004,P002,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Mở,26/12/2023,
+R0005,P002,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,13/12/2023,21/12/2023
+R0006,P002,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,12/01/2024,25/01/2024
+R0007,P002,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đang xử lý,19/12/2023,
+R0008,P002,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Mở,13/01/2024,
+R0009,P002,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,04/12/2023,24/01/2024
+R0010,P002,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Mở,29/12/2023,
+R0011,P002,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đang xử lý,25/12/2023,
+R0012,P002,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đang xử lý,08/01/2024,
+R0013,P003,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đã xử lý,13/11/2025,
+R0014,P003,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Đã xử lý,15/12/2025,12/02/2026
+R0015,P003,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,18/10/2025,31/10/2025
+R0016,P003,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,04/03/2026,07/04/2026
+R0017,P003,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đã xử lý,17/12/2025,02/01/2026
+R0018,P003,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,16/03/2026,30/04/2026
+R0019,P003,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,13/07/2025,29/07/2025
+R0020,P004,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,28/11/2022,21/12/2022
+R0021,P004,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,26/01/2023,11/02/2023
+R0022,P004,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,13/01/2023,16/02/2023
+R0023,P004,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,10/01/2023,14/02/2023
+R0024,P004,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,28/11/2022,
+R0025,P004,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đang xử lý,14/02/2023,
+R0026,P004,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đang xử lý,18/11/2022,
+R0027,P004,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,24/11/2022,06/01/2023
+R0028,P004,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đang xử lý,31/01/2023,
+R0029,P005,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đang xử lý,30/10/2026,
+R0030,P005,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đang xử lý,02/11/2026,
+R0031,P005,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,2026-10-28,2026-11-19
+R0032,P006,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Mở,04/10/2024,
+R0033,P006,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,21/06/2024,12/08/2024
+R0034,P006,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đã xử lý,23/09/2024,10/10/2024
+R0035,P006,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,07/08/2024,20/09/2024
+R0036,P006,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,13/07/2024,21/08/2024
+R0037,P006,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Mở,13/10/2024,
+R0038,P006,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Mở,22/08/2024,
+R0039,P007,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Mở,04/11/2023,
+R0040,P007,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đang xử lý,08/01/2024,
+R0041,P007,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,06/09/2023,11/09/2023
+R0042,P008,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đã xử lý,14/09/2022,20/09/2022
+R0043,P008,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,08/04/2022,26/04/2022
+R0044,P008,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,02/04/2022,23/04/2022
+R0045,P008,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đã xử lý,31/07/2022,07/09/2022
+R0046,P008,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,19/06/2022,12/07/2022
+R0047,P008,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đang xử lý,23/05/2022,
+R0048,P009,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đã xử lý,12/06/2024,02/07/2024
+R0049,P009,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,10/07/2024,18/08/2024
+R0050,P010,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,19/05/2025,14/06/2025
+R0051,P010,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,21/11/2025,15/12/2025
+R0052,P010,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,07/10/2025,04/12/2025
+R0053,P010,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đang xử lý,17/08/2025,
+R0054,P010,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,01/12/2025,27/12/2025
+R0055,P010,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,02/06/2025,
+R0056,P011,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,25/08/2025,23/10/2025
+R0057,P011,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,02/10/2025,09/11/2025
+R0058,P012,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,12/07/2022,27/07/2022
+R0059,P012,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,09/07/2022,28/08/2022
+R0060,P012,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,19/01/2023,22/02/2023
+R0061,P012,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Mở,21/02/2023,
+R0062,P013,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đang xử lý,16/04/2026,
+R0063,P013,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đang xử lý,16/03/2026,
+R0064,P013,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,15/01/2026,20/02/2026
+R0065,P013,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,03/12/2025,30/01/2026
+R0066,P013,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,12/04/2026,17/04/2026
+R0067,P013,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,19/01/2026,27/02/2026
+R0068,P013,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,19/03/2026,28/03/2026
+R0069,P013,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đang xử lý,23/03/2026,
+R0070,P014,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,23/10/2026,28/11/2026
+R0071,P014,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,08/10/2026,14/11/2026
+R0072,P014,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,26/10/2026,04/11/2026
+R0073,P014,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,27/10/2026,02/12/2026
+R0074,P014,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Mở,10/12/2026,
+R0075,P015,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,19/05/2026,16/06/2026
+R0076,P015,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,31/05/2026,05/06/2026
+R0077,P015,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,19/05/2026,22/06/2026
+R0078,P015,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,08/05/2026,13/06/2026
+R0079,P016,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đã xử lý,06/04/2023,08/05/2023
+R0080,P016,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,04/12/2022,19/12/2022
+R0081,P016,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đã xử lý,22/03/2023,25/03/2023
+R0082,P016,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,03/04/2023,20/04/2023
+R0083,P016,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,06/08/2023,08/09/2023
+R0084,P016,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,15/08/2022,18/09/2022
+R0085,P016,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,27/12/2022,17/02/2023
+R0086,P016,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,09/09/2022,19/09/2022
+R0087,P017,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đang xử lý,17/08/2025,
+R0088,P017,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,25/01/2025,25/02/2025
+R0089,P017,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Mở,21/07/2025,
+R0090,P018,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đang xử lý,04/08/2025,
+R0091,P018,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đang xử lý,01/03/2025,
+R0092,P018,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Mở,2025-07-19,
+R0093,P019,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,27/10/2026,23/11/2026
+R0094,P019,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đang xử lý,2026-11-12,
+R0095,P019,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,05/11/2026,11/12/2026
+R0096,P019,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,13/08/2026,10/10/2026
+R0097,P019,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Mở,16/05/2026,
+R0098,P019,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đang xử lý,04/03/2026,
+R0099,P019,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đang xử lý,07/12/2025,
+R0100,P019,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đang xử lý,08/10/2025,
+R0101,P020,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,04/04/2024,06/05/2024
+R0102,P020,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,30/10/2023,17/11/2023
+R0103,P020,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,10/07/2024,24/08/2024
+R0104,P020,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đang xử lý,11/05/2024,
+R0105,P020,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Mở,28/09/2024,
+R0106,P020,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,18/03/2024,24/03/2024
+R0107,P020,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đã xử lý,10/12/2023,16/01/2024
+R0108,P021,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đang xử lý,17/09/2026,
+R0109,P021,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đang xử lý,11/11/2026,
+R0110,P021,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,2026-06-27,2026-08-06
+R0111,P021,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đang xử lý,26/10/2026,
+R0112,P021,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Mở,09/07/2026,
+R0113,P021,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đang xử lý,09/07/2026,
+R0114,P022,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,05/07/2023,17/08/2023
+R0115,P022,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Mở,29/07/2023,
+R0116,P022,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,27/05/2023,24/06/2023
+R0117,P022,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,17/04/2023,25/05/2023
+R0118,P022,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,22/01/2023,10/03/2023
+R0119,P023,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,05/11/2023,14/11/2023
+R0120,P023,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Mở,16/12/2023,
+R0121,P023,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,06/12/2023,04/02/2024
+R0122,P024,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đang xử lý,2026-10-19,
+R0123,P024,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đang xử lý,07/11/2026,
+R0124,P024,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Cao,Đang xử lý,20/08/2026,
+R0125,P024,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đang xử lý,02/12/2026,
+R0126,P024,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Đã xử lý,23/07/2026,14/08/2026
+R0127,P025,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,30/12/2023,24/01/2024
+R0128,P025,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,24/11/2023,05/01/2024
+R0129,P025,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,19/12/2023,03/01/2024
+R0130,P025,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,20/12/2023,15/01/2024
+R0131,P025,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,12/01/2024,17/02/2024
+R0132,P025,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đang xử lý,20/02/2024,
+R0133,P025,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,06/01/2024,06/02/2024
+R0134,P026,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Cao,Đã xử lý,04/10/2023,18/10/2023
+R0135,P026,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,06/07/2024,10/08/2024
+R0136,P026,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Mở,01/01/2024,
+R0137,P026,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,19/10/2024,
+R0138,P026,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,14/03/2024,25/04/2024
+R0139,P026,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đã xử lý,26/06/2024,19/08/2024
+R0140,P026,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,28/12/2023,17/01/2024
+R0141,P026,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,19/10/2024,02/12/2024
+R0142,P026,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,01/10/2024,19/10/2024
+R0143,P026,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,27/07/2023,30/07/2023
+R0144,P026,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,13/06/2024,02/07/2024
+R0145,P026,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,16/05/2024,10/06/2024
+R0146,P027,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Đã xử lý,19/03/2026,18/05/2026
+R0147,P027,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,25/02/2026,21/04/2026
+R0148,P027,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,08/12/2025,04/02/2026
+R0149,P027,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,10/04/2025,21/05/2025
+R0150,P027,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đã xử lý,06/05/2025,12/06/2025
+R0151,P027,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,05/11/2025,08/12/2025
+R0152,P027,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,30/07/2025,23/08/2025
+R0153,P028,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,15/05/2023,01/06/2023
+R0154,P028,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đang xử lý,05/07/2023,
+R0155,P029,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Mở,26/06/2023,
+R0156,P029,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Mở,27/03/2023,
+R0157,P029,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đang xử lý,19/07/2023,
+R0158,P029,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đang xử lý,20/05/2023,
+R0159,P029,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đang xử lý,24/11/2023,
+R0160,P030,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,28/04/2022,21/06/2022
+R0161,P030,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đã xử lý,19/09/2022,25/10/2022
+R0162,P030,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Mở,07/10/2022,
+R0163,P030,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,30/06/2022,04/08/2022
+R0164,P030,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,21/08/2022,25/09/2022
+R0165,P030,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,14/09/2022,21/09/2022
+R0166,P030,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đã xử lý,06/06/2022,14/06/2022
+R0167,P031,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,22/06/2022,21/08/2022
+R0168,P031,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,10/11/2022,18/11/2022
+R0169,P032,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đang xử lý,16/04/2026,
+R0170,P032,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đang xử lý,17/07/2026,
+R0171,P032,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,03/06/2026,29/06/2026
+R0172,P032,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,14/04/2026,23/05/2026
+R0173,P033,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,26/08/2026,06/09/2026
+R0174,P033,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đang xử lý,16/06/2026,
+R0175,P034,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đang xử lý,29/07/2022,
+R0176,P034,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,08/07/2022,12/07/2022
+R0177,P034,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,12/05/2022,29/06/2022
+R0178,P034,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,27/05/2022,11/07/2022
+R0179,P034,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,12/04/2022,07/06/2022
+R0180,P035,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,23/11/2023,08/01/2024
+R0181,P035,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đã xử lý,30/09/2023,31/10/2023
+R0182,P035,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,16/12/2023,31/12/2023
+R0183,P036,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đã xử lý,24/04/2023,23/05/2023
+R0184,P036,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,02/12/2022,07/01/2023
+R0185,P036,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,15/06/2023,24/07/2023
+R0186,P036,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,28/05/2023,07/07/2023
+R0187,P036,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,13/04/2023,23/05/2023
+R0188,P036,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đang xử lý,18/06/2023,
+R0189,P037,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đang xử lý,08/06/2023,
+R0190,P037,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,2023-05-09,2023-07-02
+R0191,P037,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đang xử lý,01/06/2023,
+R0192,P038,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,29/08/2022,21/10/2022
+R0193,P038,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,25/11/2022,19/12/2022
+R0194,P038,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,03/03/2023,18/03/2023
+R0195,P038,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,04/06/2023,
+R0196,P038,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Cao,Đã xử lý,27/03/2023,06/05/2023
+R0197,P039,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Đang xử lý,10/04/2026,
+R0198,P039,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,07/06/2026,21/07/2026
+R0199,P039,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,28/04/2026,25/06/2026
+R0200,P039,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Mở,04/06/2026,
+R0201,P039,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,08/05/2026,24/06/2026
+R0202,P040,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,14/03/2023,27/04/2023
+R0203,P040,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đang xử lý,2023-05-06,
+R0204,P040,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,08/03/2023,05/05/2023
+R0205,P040,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,06/02/2023,29/03/2023
+R0206,P040,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,26/01/2023,23/03/2023
+R0207,P040,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đã xử lý,07/02/2023,18/02/2023
+R0208,P041,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đã xử lý,04/10/2022,27/11/2022
+R0209,P041,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,20/07/2022,20/08/2022
+R0210,P041,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,27/08/2022,05/09/2022
+R0211,P041,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,22/07/2022,17/08/2022
+R0212,P041,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Mở,13/01/2023,
+R0213,P041,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,06/08/2022,21/09/2022
+R0214,P042,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đang xử lý,29/10/2025,
+R0215,P042,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,05/09/2025,24/09/2025
+R0216,P042,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,02/10/2025,08/10/2025
+R0217,P042,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đã xử lý,03/10/2025,03/11/2025
+R0218,P042,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đã xử lý,24/07/2025,08/09/2025
+R0219,P043,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Mở,23/01/2025,
+R0220,P043,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Mở,16/02/2025,
+R0221,P043,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đã xử lý,05/11/2024,30/12/2024
+R0222,P043,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Đang xử lý,04/09/2024,
+R0223,P043,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đã xử lý,27/01/2025,09/02/2025
+R0224,P043,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,2024-10-11,2024-10-29
+R0225,P043,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,30/08/2024,02/09/2024
+R0226,P044,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,26/09/2026,13/10/2026
+R0227,P044,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,25/09/2026,10/11/2026
+R0228,P044,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,09/10/2026,16/10/2026
+R0229,P044,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Thấp,Đang xử lý,13/11/2026,
+R0230,P044,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,09/10/2026,02/12/2026
+R0231,P044,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,06/11/2026,30/11/2026
+R0232,P045,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Mở,29/08/2023,
+R0233,P045,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đang xử lý,21/04/2024,
+R0234,P045,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,05/12/2023,
+R0235,P045,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Mở,08/11/2023,
+R0236,P045,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đã xử lý,21/11/2023,05/01/2024
+R0237,P045,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đang xử lý,24/03/2024,
+R0238,P045,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Đã xử lý,06/01/2024,12/01/2024
+R0239,P045,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Cao,Đang xử lý,12/09/2023,
+R0240,P046,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,09/06/2025,26/07/2025
+R0241,P046,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Cao,Đã xử lý,01/06/2025,27/07/2025
+R0242,P047,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Cao,Đang xử lý,18/01/2024,
+R0243,P047,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đã xử lý,22/11/2023,11/12/2023
+R0244,P047,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,12/10/2023,07/11/2023
+R0245,P047,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,27/12/2023,31/12/2023
+R0246,P048,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,30/06/2026,03/08/2026
+R0247,P048,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,03/07/2026,18/08/2026
+R0248,P049,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,09/11/2023,03/12/2023
+R0249,P049,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đã xử lý,01/10/2023,09/10/2023
+R0250,P049,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,01/06/2024,22/06/2024
+R0251,P049,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,31/12/2023,22/01/2024
+R0252,P050,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Cao,Mở,25/01/2025,
+R0253,P050,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,05/06/2024,28/06/2024
+R0254,P050,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,06/08/2024,20/08/2024
+R0255,P050,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,05/12/2024,18/01/2025
+R0256,P050,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Cao,Đã xử lý,04/05/2024,29/05/2024
+R0257,P051,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Cao,Đang xử lý,17/03/2024,
+R0258,P051,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,22/12/2023,11/02/2024
+R0259,P052,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Trung bình,Đang xử lý,02/08/2025,
+R0260,P052,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đã xử lý,15/04/2025,27/04/2025
+R0261,P052,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Thấp,Đã xử lý,21/06/2025,14/07/2025
+R0262,P052,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đang xử lý,06/05/2025,
+R0263,P052,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,21/02/2025,27/02/2025
+R0264,P052,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đã xử lý,28/05/2025,10/07/2025
+R0265,P053,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Cao,Đã xử lý,18/02/2026,11/04/2026
+R0266,P053,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Mở,20/09/2026,
+R0267,P053,Nhân lực,Thiếu nhân sự chuyên môn trong giai đoạn cao điểm,Trung bình,Mở,20/09/2026,
+R0268,P053,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Thấp,Mở,27/07/2026,
+R0269,P054,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,28/06/2023,25/08/2023
+R0270,P054,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Thấp,Đã xử lý,2023-08-23,2023-08-28
+R0271,P054,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đang xử lý,08/08/2023,
+R0272,P054,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đang xử lý,29/08/2023,
+R0273,P054,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Cao,Đã xử lý,11/07/2023,13/08/2023
+R0274,P054,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Trung bình,Đã xử lý,11/07/2023,14/07/2023
+R0275,P054,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Mở,2023-06-25,
+R0276,P055,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,11/12/2023,06/02/2024
+R0277,P055,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,12/10/2023,20/10/2023
+R0278,P056,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Trung bình,Đang xử lý,13/02/2025,
+R0279,P056,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,21/11/2024,25/11/2024
+R0280,P056,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,27/01/2025,26/02/2025
+R0281,P056,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,20/11/2024,04/12/2024
+R0282,P056,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,03/11/2024,07/12/2024
+R0283,P056,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,08/09/2024,15/09/2024
+R0284,P056,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,09/11/2024,31/12/2024
+R0285,P056,Pháp lý,Chậm cấp phép hoặc phê duyệt hồ sơ,Thấp,Đã xử lý,14/11/2024,10/12/2024
+R0286,P057,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đã xử lý,30/07/2026,19/09/2026
+R0287,P057,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đang xử lý,19/07/2026,
+R0288,P057,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,15/06/2026,14/07/2026
+R0289,P057,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,03/07/2026,17/07/2026
+R0290,P057,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,02/05/2026,02/06/2026
+R0291,P057,Chi phí,Phát sinh khối lượng ngoài hợp đồng,Thấp,Đã xử lý,16/07/2026,06/09/2026
+R0292,P057,Chất lượng,Kết quả kiểm tra chưa đạt tiêu chuẩn nghiệm thu,Trung bình,Đã xử lý,04/07/2026,29/07/2026
+R0293,P057,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Trung bình,Đang xử lý,03/10/2026,
+R0294,P057,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Cao,Đã xử lý,06/08/2026,13/08/2026
+R0295,P058,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Trung bình,Đã xử lý,01/07/2026,12/07/2026
+R0296,P058,Tiến độ,Nhà cung cấp giao vật tư chậm so với kế hoạch,Thấp,Đã xử lý,02/04/2026,23/04/2026
+R0297,P058,Yêu cầu,Khách hàng thay đổi phạm vi yêu cầu,Trung bình,Đã xử lý,08/02/2026,26/02/2026
+R0298,P059,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Cao,Đã xử lý,07/01/2023,20/02/2023
+R0299,P059,Tiến độ,Thời tiết ảnh hưởng tiến độ thi công,Thấp,Đã xử lý,18/10/2022,23/10/2022
+R0300,P060,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đã xử lý,31/07/2023,15/08/2023
+R0301,P060,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Thấp,Đang xử lý,02/10/2023,
+R0302,P060,Dữ liệu/Hệ thống,Lỗi tích hợp dữ liệu giữa các hệ thống,Trung bình,Đang xử lý,10/10/2023,
+R0303,P060,Chi phí,Giá hóa chất đầu vào tăng so với dự toán,Trung bình,Đã xử lý,2023-08-02,2023-09-13
+R0304,P060,Kỹ thuật,Thông số quy trình chưa đạt yêu cầu sau thử nghiệm,Thấp,Đã xử lý,18/10/2023,14/11/2023

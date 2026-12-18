@@ -1,0 +1,41 @@
+﻿staff_id,full_name,role,department,join_date
+NV001,Nhân viên NV001,Quản lý dự án,Phòng Dự án,08/04/2018
+NV002,Nhân viên NV002,Quản lý dự án,Phòng Dự án,12/07/2020
+NV003,Nhân viên NV003,Quản lý dự án,Phòng Dự án,26/07/2019
+NV004,Nhân viên NV004,Quản lý dự án,Phòng Dự án,08/06/2021
+NV005,Nhân viên NV005,Quản lý dự án,Phòng Dự án,09/08/2018
+NV006,Nhân viên NV006,Quản lý dự án,Phòng Dự án,15/05/2017
+NV007,Nhân viên NV007,Quản lý dự án,Phòng Dự án,05/09/2018
+NV008,Nhân viên NV008,Quản lý dự án,Phòng Dự án,02/02/2015
+NV009,Nhân viên NV009,Kỹ sư,Phòng Kỹ thuật,14/05/2016
+NV010,Nhân viên NV010,Kỹ sư,Phòng Kỹ thuật,05/02/2017
+NV011,Nhân viên NV011,Kỹ sư,Phòng Kỹ thuật,30/07/2020
+NV012,Nhân viên NV012,Kỹ sư,Phòng Kỹ thuật,16/08/2021
+NV013,Nhân viên NV013,Kỹ sư,Phòng Kỹ thuật,19/04/2021
+NV014,Nhân viên NV014,Kỹ sư,Phòng Kỹ thuật,12/03/2017
+NV015,Nhân viên NV015,Kỹ sư,Phòng Kỹ thuật,05/08/2016
+NV016,Nhân viên NV016,Kỹ sư,Phòng Kỹ thuật,27/04/2016
+NV017,Nhân viên NV017,Kỹ sư,Phòng Kỹ thuật,07/05/2019
+NV018,Nhân viên NV018,Kỹ sư,Phòng Kỹ thuật,18/06/2018
+NV019,Nhân viên NV019,Chuyên viên R&D,Phòng R&D,14/01/2019
+NV020,Nhân viên NV020,Chuyên viên R&D,Phòng R&D,21/07/2020
+NV021,Nhân viên NV021,Chuyên viên R&D,Phòng R&D,01/07/2018
+NV022,Nhân viên NV022,Chuyên viên R&D,Phòng R&D,03/12/2021
+NV023,Nhân viên NV023,Chuyên viên R&D,Phòng R&D,09/02/2020
+NV024,Nhân viên NV024,Chuyên viên R&D,Phòng R&D,30/11/2017
+NV025,Nhân viên NV025,Chuyên viên R&D,Phòng R&D,19/03/2021
+NV026,Nhân viên NV026,Chuyên viên R&D,Phòng R&D,16/08/2021
+NV027,Nhân viên NV027,Lập trình viên,Phòng Công nghệ thông tin,20/12/2016
+NV028,Nhân viên NV028,Lập trình viên,Phòng Công nghệ thông tin,26/08/2015
+NV029,Nhân viên NV029,Lập trình viên,Phòng Công nghệ thông tin,09/06/2018
+NV030,Nhân viên NV030,Lập trình viên,Phòng Công nghệ thông tin,25/03/2021
+NV031,Nhân viên NV031,Lập trình viên,Phòng Công nghệ thông tin,04/08/2021
+NV032,Nhân viên NV032,Lập trình viên,Phòng Công nghệ thông tin,13/08/2019
+NV033,Nhân viên NV033,Chuyên viên cung ứng,Phòng Cung ứng,18/08/2016
+NV034,Nhân viên NV034,Chuyên viên cung ứng,Phòng Cung ứng,11/12/2015
+NV035,Nhân viên NV035,Chuyên viên cung ứng,Phòng Cung ứng,11/05/2020
+NV036,Nhân viên NV036,Chuyên viên cung ứng,Phòng Cung ứng,29/12/2020
+NV037,Nhân viên NV037,Chuyên viên cung ứng,Phòng Cung ứng,03/08/2019
+NV038,Nhân viên NV038,Chuyên viên tài chính dự án,Phòng Tài chính,24/11/2015
+NV039,Nhân viên NV039,Chuyên viên tài chính dự án,Phòng Tài chính,03/08/2015
+NV040,Nhân viên NV040,Chuyên viên tài chính dự án,Phòng Tài chính,11/08/2018

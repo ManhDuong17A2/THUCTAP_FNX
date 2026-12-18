@@ -1,0 +1,34 @@
+﻿bang,quy_tac,so_dong
+assignments,Đổi định dạng ngày: assigned_date,9297
+costs,Đổi định dạng ngày: cost_date,5165
+projects,Đổi định dạng ngày: planned_start,55
+projects,Đổi định dạng ngày: planned_end,55
+projects,Đổi định dạng ngày: actual_start,55
+projects,Đổi định dạng ngày: actual_end,45
+risks,Đổi định dạng ngày: identified_date,292
+risks,Đổi định dạng ngày: resolved_date,199
+staff,Đổi định dạng ngày: join_date,40
+tasks,Đổi định dạng ngày: planned_start,7006
+tasks,Đổi định dạng ngày: planned_end,7006
+tasks,Đổi định dạng ngày: actual_start,6065
+tasks,Đổi định dạng ngày: actual_end,5783
+work_packages,Đổi định dạng ngày: planned_start,568
+work_packages,Đổi định dạng ngày: planned_end,568
+costs,Chuẩn hóa: cost_category,160
+tasks,Chuẩn hóa: priority,221
+projects,Chuẩn hóa: client_name,7
+costs,Xóa dòng trùng hoàn toàn,53
+costs,Gắn cờ: project_id_suy_ra,53
+costs,Gắn cờ: nghi_trung_noi_dung,74
+costs,Gắn cờ: doi_tu_trieu_dong,53
+costs,Gắn cờ: doi_dau_so_am,16
+costs,Gắn cờ: chia_100,16
+costs,Gắn cờ: lech_ke_hoach_tren_50%,9
+projects,Gắn cờ: ngan_sach_tu_goi_cong_viec,2
+projects,Gắn cờ: ket_thuc_truoc_bat_dau,1
+projects,Gắn cờ: hoan_thanh_thieu_ngay_ket_thuc,3
+tasks,Gắn cờ: ket_thuc_truoc_bat_dau,64
+tasks,Gắn cờ: hoan_thanh_thieu_ngay_ket_thuc,255
+tasks,Gắn cờ: hoan_thanh_chua_100%,127
+tasks,Gắn cờ: hoan_thanh_thieu_ngay_bat_dau,95
+risks,Gắn cờ: da_xu_ly_thieu_ngay,6
